@@ -81,7 +81,24 @@
   [hidden]{ display:none !important; }
   button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; -webkit-tap-highlight-color:transparent; }
   a{ color:inherit; text-decoration:none; }
-  img{ display:block; max-width:100%; }
+  img{
+    display:block; max-width:100%;
+    -webkit-user-drag:none; user-drag:none;
+    -webkit-user-select:none; user-select:none;
+    -webkit-touch-callout:none;
+  }
+
+  /* ============ Image download protection (no watermark; no save/drag) ============ */
+  .img-shield{
+    position:absolute; inset:0; z-index:2; background:transparent;
+    -webkit-user-drag:none; -webkit-user-select:none; user-select:none; -webkit-touch-callout:none;
+  }
+  .card-btn .img-shield{ cursor:pointer; }
+  .lb-shield{
+    position:absolute; inset:0; z-index:1; background:transparent;
+    -webkit-user-drag:none; -webkit-user-select:none; user-select:none; -webkit-touch-callout:none;
+  }
+  .lb-missing{ z-index:2; }
   ::selection{ background:var(--accent); color:var(--accent-ink); }
   :focus-visible{ outline:2px solid var(--accent); outline-offset:3px; }
   ::-webkit-scrollbar{ width:10px; height:10px; }
@@ -742,6 +759,7 @@
   <div class="lb-stage" id="lbStage">
     <div class="lb-spinner" aria-hidden="true"></div>
     <img class="lb-img" id="lbImg" alt="" draggable="false">
+    <div class="lb-shield" id="lbShield" aria-hidden="true"></div>
     <div class="lb-missing" id="lbMissing" hidden>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
       <strong>Image not found</strong>
@@ -1158,6 +1176,7 @@ var FINEART_WORKS = [[1,"the-stones","02.jpg","2016.02.15","[Families] 02.jpg"],
             esc('View photo No. ' + pad(it.idx) + ' — ' + c.label + ', ' + dateText(it, false)) + '">' +
             '<div class="thumb">' +
               '<img src="' + thumbSrcFor(it) + '" alt="' + esc(c.label + ' — ' + it.orig) + '" loading="lazy" decoding="async" draggable="false">' +
+              '<span class="img-shield" aria-hidden="true"></span>' +
               '<span class="thumb-no">' + pad(it.idx) + '</span>' +
               '<span class="thumb-cat"><i class="t-dot" style="background:' + c.color + '"></i>' + esc(c.label) + '</span>' +
               '<span class="thumb-missing">' +
@@ -1177,6 +1196,7 @@ var FINEART_WORKS = [[1,"the-stones","02.jpg","2016.02.15","[Families] 02.jpg"],
       );
     }
     grid.innerHTML = parts.join('');
+    hardenImages(grid);
   }
 
   grid.addEventListener('load', function (e) {
@@ -1205,6 +1225,35 @@ var FINEART_WORKS = [[1,"the-stones","02.jpg","2016.02.15","[Families] 02.jpg"],
   $('bannerClose').addEventListener('click', function () {
     state.bannerDismissed = true;
     banner.hidden = true;
+  });
+
+  /* ---------------- Image download protection (no watermark) ----------------
+     Click, swipe, hover and lightbox zoom/navigation keep working; the browser's
+     image save / drag / right-click menu are blocked on photos. */
+  function protectedTarget(t) {
+    if (!t || !t.closest) return false;
+    return !!t.closest('img, .thumb, .card, .img-shield, .lb-stage, .lb-shield, .hero');
+  }
+  function hardenImages(scope) {
+    var list = (scope || document).querySelectorAll('img');
+    for (var i = 0; i < list.length; i++) {
+      list[i].setAttribute('draggable', 'false');
+    }
+  }
+  hardenImages(document);
+  document.addEventListener('contextmenu', function (e) {
+    if (protectedTarget(e.target)) e.preventDefault();
+  }, true);
+  document.addEventListener('dragstart', function (e) {
+    var t = e.target;
+    if (t && (t.tagName === 'IMG' || protectedTarget(t))) e.preventDefault();
+  }, true);
+  document.addEventListener('keydown', function (e) {
+    if ((e.ctrlKey || e.metaKey) && !e.altKey && (e.key === 's' || e.key === 'S')) {
+      var t = e.target;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      e.preventDefault();
+    }
   });
 
   /* ---------------- Toast ---------------- */
