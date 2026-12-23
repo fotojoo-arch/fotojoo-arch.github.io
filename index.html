@@ -494,6 +494,8 @@
   .lb-img.shown{ opacity:1; }
   .lb-img.fail{ display:none; }
   #lbImg.lb-small-card{ max-height:55vh; max-width:62vw; }
+  /* The Island only: show at 80% of the normal lightbox fit (other categories stay 100%). */
+  .lb-img.island-scale{ max-width:80%; max-height:80%; }
   .lb-spinner{
     position:absolute; top:50%; left:50%; width:36px; height:36px; margin:-18px 0 0 -18px;
     border-radius:50%; border:2px solid rgba(255,255,255,.16); border-top-color:#d6b47c;
@@ -1303,6 +1305,7 @@ var FINEART_WORKS = [[1,"the-stones","02.jpg","2016.02.15","[Families] 02.jpg"],
     lbMissing.hidden = true;
     lbImg.classList.remove('shown', 'fail');
     lbImg.classList.toggle('lb-small-card', (it.cat === 'animal-cards' || it.cat === 'polaroid-notes') && it.flag !== 'photo');
+    lbImg.classList.toggle('island-scale', it.cat === 'island');
     lbImg.alt = c.label + ' — ' + it.orig;
     lbImg.src = srcFor(it);
 
