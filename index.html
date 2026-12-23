@@ -1,0 +1,1623 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-size="medium">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joo Jaehong · Commercial Photography — Advertising Photography Archive</title>
+<meta name="description" content="Joo Jaehong · Commercial Photography &amp; Fine Art — Portfolio Archive · Since 1997 · 617 Works.">
+<!-- Web fonts: Google Fonts when online (Noto Sans / Noto Sans KR for text, Dancing Script for the hero script line); offline the font stacks fall back to local Noto / system fonts and cursive. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&amp;family=Noto+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&amp;family=Noto+Sans+KR:wght@300;400;600;700;800&amp;display=swap">
+<style>
+  /* ============ Tokens ============ */
+  :root{
+    --topbar-h: 64px;
+    --font-sans: "Noto Sans", "Noto Sans KR", "Noto Sans CJK KR", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    --font-serif: "Noto Sans", "Noto Sans KR", "Noto Sans CJK KR", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    --font-script: "Dancing Script", "Caveat", "Segoe Script", "Brush Script MT", "Apple Chancery", cursive;
+    --bg:#0a0a0d;
+    --bg-2:#101015;
+    --surface:#15151b;
+    --line:rgba(255,255,255,.08);
+    --line-2:rgba(255,255,255,.17);
+    --text:#f3f0ea;
+    --text-2:#b7b1a7;
+    --text-3:#7d776e;
+    --accent:#d6b47c;
+    --accent-ink:#1b1405;
+    --accent-orange:#ff7a1a;
+    --accent-orange-ink:#1a0c02;
+    --pill:rgba(255,255,255,.06);
+    --topbar-bg:rgba(10,10,13,.84);
+    --thumb-bg:#17171e;
+    --shadow:0 20px 60px rgba(0,0,0,.45);
+    --hero-glow:rgba(214,180,124,.13);
+    --hero-photo-opacity:.17;
+    --grid-gap:20px;
+    --grid-min:255px;
+    --radius:3px;
+  }
+  [data-theme="light"]{
+    --bg:#f4f1ea;
+    --bg-2:#ece8df;
+    --surface:#fffdf9;
+    --line:rgba(25,20,10,.11);
+    --line-2:rgba(25,20,10,.24);
+    --text:#161513;
+    --text-2:#4c4840;
+    --text-3:#7f796d;
+    --accent:#9a6f27;
+    --accent-ink:#fffaf0;
+    --accent-orange:#c2410c;
+    --accent-orange-ink:#fffaf0;
+    --pill:rgba(25,20,10,.055);
+    --topbar-bg:rgba(244,241,234,.88);
+    --thumb-bg:#e7e2d7;
+    --shadow:0 18px 50px rgba(40,30,10,.12);
+    --hero-glow:rgba(180,140,70,.15);
+    --hero-photo-opacity:.12;
+  }
+  [data-size="large"]{ --grid-gap:32px; --grid-min:430px; }
+  [data-size="medium"]{ --grid-gap:20px; --grid-min:255px; }
+  [data-size="compact"]{ --grid-gap:10px; --grid-min:150px; }
+
+  /* ============ Base ============ */
+  *,*::before,*::after{ box-sizing:border-box; }
+  *{ margin:0; padding:0; }
+  html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:var(--font-sans);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+    transition:background-color .3s ease, color .3s ease;
+  }
+  body.no-scroll{ overflow:hidden; }
+  [hidden]{ display:none !important; }
+  button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; -webkit-tap-highlight-color:transparent; }
+  a{ color:inherit; text-decoration:none; }
+  img{ display:block; max-width:100%; }
+  ::selection{ background:var(--accent); color:var(--accent-ink); }
+  :focus-visible{ outline:2px solid var(--accent); outline-offset:3px; }
+  ::-webkit-scrollbar{ width:10px; height:10px; }
+  ::-webkit-scrollbar-track{ background:transparent; }
+  ::-webkit-scrollbar-thumb{ background:var(--line-2); border-radius:99px; border:3px solid var(--bg); }
+
+  .skip-link{
+    position:absolute; left:16px; top:-60px; z-index:999;
+    padding:10px 16px; border-radius:99px; background:var(--text); color:var(--bg);
+    font-size:13px; font-weight:600; transition:top .2s ease;
+  }
+  .skip-link:focus{ top:12px; }
+
+  /* ============ Topbar ============ */
+  .topbar{
+    position:sticky; top:0; z-index:60; height:var(--topbar-h);
+    background:var(--topbar-bg);
+    -webkit-backdrop-filter:blur(18px) saturate(1.25);
+    backdrop-filter:blur(18px) saturate(1.25);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-inner{
+    max-width:1560px; height:100%; margin:0 auto; padding:0 28px;
+    display:flex; align-items:center; justify-content:space-between; gap:16px;
+  }
+  .brand{ display:flex; align-items:center; gap:12px; min-width:0; }
+  .brand-mark{
+    flex:none; width:34px; height:34px; display:grid; place-items:center;
+    border:1px solid var(--line-2); border-radius:2px;
+    font-family:var(--font-serif); font-size:19px; line-height:1; color:var(--accent);
+  }
+  .brand-text{ display:flex; flex-direction:column; justify-content:center; gap:6px; line-height:1.15; min-width:0; }
+  .brand-name{ font-size:14.5px; font-weight:700; letter-spacing:.06em; line-height:1.15; white-space:nowrap; }
+  .brand-sub{ font-size:9.5px; letter-spacing:.26em; text-transform:uppercase; color:var(--text-3); line-height:1.15; white-space:nowrap; }
+  .topbar-tools{ display:flex; align-items:center; gap:10px; }
+  .view-count{ font-size:12px; letter-spacing:.09em; color:var(--text-2); white-space:nowrap; margin-right:4px; font-variant-numeric:tabular-nums; }
+  .view-count b{ color:var(--accent); font-weight:700; }
+  .tool-btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:7px;
+    height:36px; padding:0 15px; border:1px solid var(--line-2); border-radius:99px;
+    background:var(--pill); color:var(--text-2);
+    font-size:12.5px; letter-spacing:.02em; white-space:nowrap;
+    transition:color .2s ease, border-color .2s ease, background-color .2s ease, transform .2s ease;
+  }
+  .tool-btn:hover{ color:var(--text); border-color:var(--accent); background:var(--surface); }
+  .tool-btn:active{ transform:scale(.97); }
+  .topbar-about{
+    display:inline-flex; align-items:center; justify-content:center;
+    height:36px; padding:0 15px; border:1px solid var(--line-2); border-radius:99px;
+    background:transparent; color:var(--accent-orange);
+    font-size:12.5px; font-weight:700; letter-spacing:.03em; white-space:nowrap;
+    transition:color .2s ease, border-color .2s ease, background-color .2s ease, transform .2s ease;
+  }
+  .topbar-about:hover{ background:var(--accent-orange); border-color:var(--accent-orange); color:var(--accent-orange-ink); }
+  .topbar-about:active{ transform:scale(.97); }
+  .tool-btn svg{ width:15px; height:15px; flex:none; }
+  .tool-btn.icon-only{ width:36px; padding:0; }
+  [data-theme="dark"] .icon-moon{ display:none; }
+  [data-theme="dark"] .icon-sun{ display:block; }
+  [data-theme="light"] .icon-sun{ display:none; }
+  [data-theme="light"] .icon-moon{ display:block; }
+
+  /* ============ Hero ============ */
+  .hero{
+    position:relative; overflow:hidden;
+    border-bottom:1px solid var(--line);
+    background:
+      radial-gradient(900px 420px at 14% -20%, var(--hero-glow), transparent 68%),
+      linear-gradient(180deg, var(--bg-2), var(--bg));
+  }
+  .hero-inner{
+    position:relative; z-index:2;
+    max-width:1560px; margin:0 auto; padding:86px 28px 44px;
+  }
+  .hero-kicker{
+    display:flex; align-items:center; gap:14px;
+    font-size:11px; font-weight:600; letter-spacing:.34em; text-transform:uppercase;
+    color:var(--accent); margin-bottom:24px;
+    animation:fadeUp .7s cubic-bezier(.2,.7,.2,1) both;
+  }
+  .hero-kicker::before{ content:""; width:38px; height:1px; background:var(--accent); display:inline-block; }
+  .hero-title{
+    display:flex; flex-wrap:wrap; align-items:baseline;
+    column-gap:.14em; row-gap:.02em;
+    font-size:clamp(2rem, 4.5vw, 4.2rem);
+    font-weight:800; letter-spacing:-.025em; line-height:1.06;
+    animation:fadeUp .7s .05s cubic-bezier(.2,.7,.2,1) both;
+  }
+  .hero-title .hero-name{ white-space:nowrap; }
+  .hero-title .hero-tail{ display:inline-flex; align-items:baseline; gap:.14em; white-space:nowrap; min-width:0; }
+  .hero-title .hero-dot{ color:var(--accent); font-weight:400; }
+  .hero-title .hero-script{
+    font-family:var(--font-script); font-style:normal; font-weight:600; font-size:.62em; letter-spacing:0; line-height:1.1;
+  }
+  .hero-sub{
+    margin-top:18px; font-size:clamp(.92rem, 1.25vw, 1.08rem);
+    color:var(--accent-orange); letter-spacing:.16em;
+    animation:fadeUp .7s .1s cubic-bezier(.2,.7,.2,1) both;
+  }
+  .hero-stats{
+    position:relative; z-index:2;
+    max-width:1560px; margin:0 auto; padding:0 28px 48px;
+    display:flex; flex-wrap:wrap; gap:40px;
+    animation:fadeUp .7s .15s cubic-bezier(.2,.7,.2,1) both;
+  }
+  .stat{ display:flex; flex-direction:column; gap:7px; padding-left:16px; border-left:1px solid var(--line-2); min-width:92px; }
+  .stat-num{ font-family:var(--font-serif); font-size:clamp(1.05rem, 1.61vw, 1.4rem); line-height:1; letter-spacing:.01em; font-variant-numeric:tabular-nums; }
+  .stat-num .stat-tilde{ color:var(--accent); margin:0 .06em; font-weight:300; }
+  .stat-label{ font-size:9.5px; letter-spacing:.3em; text-transform:uppercase; color:var(--text-3); }
+  .hero-bg{
+    position:absolute; inset:0; z-index:1; overflow:hidden; pointer-events:none;
+  }
+  .hero-photo{
+    position:absolute; right:0; top:0; height:100%; width:min(46%, 680px);
+    object-fit:cover; object-position:center 20%;
+    opacity:0; transition:opacity 1.1s ease;
+    filter:grayscale(.18) contrast(1.04);
+    -webkit-mask-image:
+      linear-gradient(to left, #000 0%, rgba(0,0,0,.86) 36%, rgba(0,0,0,.34) 70%, transparent 100%),
+      linear-gradient(to bottom, transparent 0%, #000 24%, #000 76%, transparent 100%);
+    -webkit-mask-composite:source-in;
+    mask-image:
+      linear-gradient(to left, #000 0%, rgba(0,0,0,.86) 36%, rgba(0,0,0,.34) 70%, transparent 100%),
+      linear-gradient(to bottom, transparent 0%, #000 24%, #000 76%, transparent 100%);
+    mask-composite:intersect;
+    pointer-events:none; user-select:none; -webkit-user-select:none;
+  }
+  .hero-bg.loaded .hero-photo{ opacity:var(--hero-photo-opacity); }
+  .hero-bg.off .hero-photo{ display:none; }
+  @keyframes fadeUp{ from{ opacity:0; transform:translateY(16px); } to{ opacity:1; transform:none; } }
+
+  /* ============ Controls (filters + size) ============ */
+  .controls{
+    position:sticky; top:var(--topbar-h); z-index:50;
+    background:var(--topbar-bg);
+    -webkit-backdrop-filter:blur(18px) saturate(1.25);
+    backdrop-filter:blur(18px) saturate(1.25);
+    border-bottom:1px solid var(--line);
+  }
+  .controls-inner{
+    max-width:1560px; margin:0 auto; padding:12px 28px;
+    display:flex; align-items:center; justify-content:space-between; gap:18px;
+  }
+  .filters{
+    display:flex; flex-wrap:wrap; gap:6px; flex:1; min-width:0;
+    padding:2px;
+  }
+  .filter{
+    flex:none; display:inline-flex; align-items:center; gap:7px;
+    height:36px; padding:0 11px; border:1px solid var(--line); border-radius:99px;
+    background:transparent; color:var(--text-2);
+    font-size:12.5px; font-weight:700; letter-spacing:.01em; white-space:nowrap;
+    scroll-snap-align:start;
+    transition:color .2s ease, background-color .2s ease, border-color .2s ease;
+  }
+  .filter:hover{ color:var(--text); border-color:var(--line-2); background:var(--pill); }
+  .filter .f-dot{ width:6px; height:6px; border-radius:50%; background:var(--cat, var(--accent)); flex:none; }
+  .filter .f-count{ font-size:11px; color:var(--text-3); font-variant-numeric:tabular-nums; letter-spacing:.02em; }
+  .filter.active{ background:var(--accent-orange); border-color:var(--accent-orange); color:var(--accent-orange-ink); font-weight:700; }
+  .filter.active .f-count{ color:var(--accent-orange-ink); }
+  .filter.active .f-dot{ box-shadow:0 0 0 1.5px rgba(0,0,0,.14); }
+  .toolbar{ display:flex; align-items:center; gap:14px; flex:none; }
+  .seg{ display:inline-flex; gap:2px; padding:3px; border:1px solid var(--line); border-radius:99px; background:var(--pill); }
+  .seg-btn{
+    height:28px; padding:0 12px; border-radius:99px;
+    font-size:12px; letter-spacing:.02em; color:var(--text-3);
+    transition:color .2s ease, background-color .2s ease;
+  }
+  .seg-btn:hover{ color:var(--text); }
+  .seg-btn.active{ background:var(--text); color:var(--bg); font-weight:700; }
+
+  /* ============ Banner ============ */
+  .banner{ max-width:1560px; margin:22px auto 0; padding:0 28px; }
+  .banner-inner{
+    display:flex; align-items:center; gap:14px; flex-wrap:wrap;
+    padding:14px 18px; border:1px solid var(--accent); border-radius:10px;
+    background:var(--surface); font-size:13px; line-height:1.55; color:var(--text-2);
+  }
+  .banner-inner svg{ width:18px; height:18px; color:var(--accent); flex:none; }
+  .banner-text{ flex:1; min-width:220px; }
+  .banner-text b{ color:var(--text); }
+  .banner-actions{ display:flex; gap:8px; flex:none; }
+  .banner-actions .tool-btn{ height:32px; font-size:12px; padding:0 13px; }
+
+  /* ============ Gallery ============ */
+  .gallery-wrap{ max-width:1560px; margin:0 auto; padding:34px 28px 84px; }
+  .section-head{ display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin-bottom:22px; }
+  .section-title{ font-size:14px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--text-2); }
+  .section-count{ font-size:12px; letter-spacing:.1em; color:var(--text-3); font-variant-numeric:tabular-nums; white-space:nowrap; }
+
+  /* ============ About & Contact modal ============ */
+  .about-modal{
+    position:fixed; inset:0; z-index:120;
+    display:flex; align-items:center; justify-content:center; padding:24px;
+  }
+  .about-backdrop{
+    position:absolute; inset:0; background:rgba(6,6,9,.72);
+    -webkit-backdrop-filter:blur(9px) saturate(1.05); backdrop-filter:blur(9px) saturate(1.05);
+    animation:aboutFade .25s ease both;
+  }
+  .about-dialog{
+    position:relative; z-index:1; width:min(900px, 100%); max-height:calc(100vh - 48px); overflow:auto;
+    animation:aboutUp .38s cubic-bezier(.2,.7,.2,1) both;
+  }
+  .about-close{
+    position:absolute; top:14px; right:14px; z-index:2;
+    width:36px; height:36px; display:grid; place-items:center;
+    border:1px solid var(--line); border-radius:50%; background:var(--bg-2); color:var(--text-2);
+    transition:color .2s ease, border-color .2s ease, background-color .2s ease;
+  }
+  .about-close:hover{ color:var(--accent-orange); border-color:var(--accent-orange); background:var(--surface); }
+  .about-close svg{ width:16px; height:16px; }
+  @keyframes aboutFade{ from{ opacity:0; } to{ opacity:1; } }
+  @keyframes aboutUp{ from{ opacity:0; transform:translateY(14px) scale(.985); } to{ opacity:1; transform:none; } }
+  .about-card{
+    position:relative; overflow:hidden;
+    display:grid; grid-template-columns:minmax(220px, 320px) minmax(0, 1fr); gap:48px;
+    padding:48px 52px 50px 50px; background:var(--surface);
+    border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow);
+  }
+  .about-card::before{ content:""; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--accent-orange); }
+  .about-kicker{ font-size:10.5px; font-weight:700; letter-spacing:.3em; text-transform:uppercase; color:var(--accent-orange); }
+  .about-name{ margin-top:16px; font-size:clamp(1.7rem, 3.2vw, 2.5rem); font-weight:800; letter-spacing:-.02em; line-height:1.08; color:var(--text); }
+  .about-role{ margin-top:8px; font-family:var(--font-script); font-size:clamp(1.05rem, 1.6vw, 1.3rem); font-weight:600; line-height:1.15; color:var(--text-2); }
+  .about-body{ display:grid; gap:32px; align-content:start; min-width:0; }
+  .about-label{ font-size:10.5px; font-weight:700; letter-spacing:.26em; text-transform:uppercase; color:var(--text-3); margin-bottom:14px; }
+  .about-bio{
+    list-style:none; font-family:var(--font-sans);
+    font-size:clamp(.95rem, 1.15vw, 1.05rem); color:var(--text);
+    line-height:1.9; letter-spacing:.01em;
+  }
+  .about-bio li{ position:relative; padding-left:18px; }
+  .about-bio li::before{ content:""; position:absolute; left:0; top:.9em; width:7px; height:1px; background:var(--accent); }
+  .about-contact{ list-style:none; display:grid; gap:11px; font-family:var(--font-sans); font-size:clamp(.9rem, 1.05vw, .98rem); }
+  .about-contact a{
+    display:inline-flex; align-items:center; max-width:100%;
+    color:var(--text-2); border-bottom:1px solid var(--line-2); padding-bottom:2px;
+    word-break:break-word; transition:color .2s ease, border-color .2s ease;
+  }
+  .about-contact a:hover{ color:var(--accent-orange); border-color:var(--accent-orange); }
+
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(var(--grid-min), 1fr));
+    gap:var(--grid-gap);
+    align-items:start;
+  }
+  .card{ position:relative; min-width:0; }
+  .card-btn{ display:block; width:100%; text-align:left; }
+  .thumb{
+    position:relative; aspect-ratio:1 / 1; overflow:hidden;
+    background:var(--thumb-bg);
+    border:1px solid var(--line); border-radius:var(--radius);
+  }
+  .thumb::before{
+    content:""; position:absolute; inset:0; z-index:0;
+    background:linear-gradient(100deg, transparent 25%, rgba(255,255,255,.055) 45%, transparent 65%);
+    background-size:220% 100%;
+    animation:shimmer 1.7s linear infinite;
+  }
+  .thumb.loaded::before{ animation:none; opacity:0; }
+  @keyframes shimmer{ from{ background-position:120% 0; } to{ background-position:-120% 0; } }
+  .thumb img{
+    position:relative; z-index:1;
+    width:100%; height:100%; object-fit:cover;
+    opacity:0; transform:scale(1.015);
+    transition:opacity .55s ease, transform 1s cubic-bezier(.2,.75,.2,1);
+    -webkit-user-drag:none;
+  }
+  .thumb img.loaded{ opacity:1; }
+  /* Portrait category: tall cadre photos frame on the face (upper area) instead of the middle */
+  .card-portrait .thumb img{ object-position:50% 18%; }
+  .card-btn:hover .thumb img.loaded,
+  .card-btn:focus-visible .thumb img.loaded{ transform:scale(1.06); }
+  .thumb::after{
+    content:""; position:absolute; inset:0; z-index:2; pointer-events:none;
+    background:linear-gradient(180deg, rgba(0,0,0,0) 48%, rgba(0,0,0,.62) 100%);
+    opacity:0; transition:opacity .35s ease;
+  }
+  .card-btn:hover .thumb::after,
+  .card-btn:focus-visible .thumb::after{ opacity:1; }
+  .thumb-no{
+    position:absolute; left:10px; top:10px; z-index:3;
+    padding:3px 7px; border-radius:2px;
+    font-size:10px; font-weight:600; letter-spacing:.14em; font-variant-numeric:tabular-nums;
+    color:#f3f0ea; background:rgba(10,10,12,.58);
+    -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px);
+    opacity:0; transform:translateY(-4px); transition:opacity .3s ease, transform .3s ease;
+  }
+  .thumb-cat{
+    position:absolute; left:12px; bottom:11px; z-index:3;
+    display:inline-flex; align-items:center; gap:7px;
+    font-size:11.5px; font-weight:600; letter-spacing:.05em; color:#f3f0ea;
+    text-shadow:0 1px 8px rgba(0,0,0,.55);
+    opacity:0; transform:translateY(5px); transition:opacity .3s ease, transform .3s ease;
+  }
+  .thumb-cat .t-dot{ width:6px; height:6px; border-radius:50%; flex:none; }
+  .card-btn:hover .thumb-no, .card-btn:focus-visible .thumb-no,
+  .card-btn:hover .thumb-cat, .card-btn:focus-visible .thumb-cat{ opacity:1; transform:none; }
+  .thumb-missing{
+    position:absolute; inset:0; z-index:4;
+    display:none; flex-direction:column; align-items:center; justify-content:center; gap:6px;
+    padding:14px; text-align:center; color:var(--text-3); font-size:11px; line-height:1.45;
+    background:var(--thumb-bg);
+  }
+  .thumb.missing img{ display:none; }
+  .thumb.missing::before{ display:none; }
+  .thumb.missing .thumb-missing{ display:flex; }
+  .thumb-missing svg{ width:24px; height:24px; opacity:.5; margin-bottom:2px; }
+  .thumb-missing b{ color:var(--text-2); font-size:11.5px; font-weight:600; letter-spacing:.04em; }
+  .thumb-missing small{ font-size:10px; word-break:break-all; opacity:.8; }
+
+  .card-info{ padding:11px 2px 0; display:flex; flex-direction:column; gap:3px; }
+  .card-top{ display:flex; align-items:baseline; justify-content:space-between; gap:10px; }
+  .card-left{ display:inline-flex; align-items:baseline; gap:9px; min-width:0; }
+  .card-no{ font-size:10.5px; font-weight:700; letter-spacing:.13em; color:var(--accent); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .card-cat{ font-size:10.5px; letter-spacing:.08em; color:var(--text-3); text-transform:uppercase; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .card-year{ font-size:10.5px; letter-spacing:.06em; color:var(--text-3); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .card-orig{ font-size:12px; color:var(--text-2); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; letter-spacing:.01em; }
+  [data-size="compact"] .card-info{ display:none; }
+  [data-size="compact"] .thumb{ border-radius:2px; }
+  [data-size="large"] .card-orig{ font-size:13px; }
+
+  /* ============ Footer ============ */
+  .site-footer{ border-top:1px solid var(--line); background:var(--bg-2); }
+  .footer-inner{ max-width:1560px; margin:0 auto; padding:38px 28px 48px; display:flex; flex-direction:column; gap:9px; }
+  .footer-title{ font-family:var(--font-serif); font-size:18px; color:var(--text-2); }
+  .footer-note{ font-size:12px; line-height:1.85; color:var(--text-3); }
+  .footer-visitors{
+    margin-top:14px; align-self:flex-start; display:inline-flex; align-items:center; gap:7px;
+    font-size:11px; line-height:1; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--text-3); font-variant-numeric:tabular-nums; white-space:nowrap;
+  }
+  .footer-visitors[hidden]{ display:none; }
+  .footer-visitors-dot{ width:5px; height:5px; border-radius:50%; background:var(--accent-orange); flex:none; }
+  .footer-visitors-label{ color:var(--text-3); }
+  .footer-visitors-sep{ color:var(--text-3); opacity:.7; margin:0 -1px; }
+  .footer-visitors-num{ color:var(--text-2); font-weight:700; letter-spacing:.08em; }
+  kbd{
+    font-family:var(--font-sans); font-size:10.5px; padding:1px 6px; margin:0 1px;
+    border:1px solid var(--line-2); border-bottom-width:2px; border-radius:4px;
+    background:var(--pill); color:var(--text-2);
+  }
+
+  /* ============ Lightbox ============ */
+  .lightbox{
+    position:fixed; inset:0; z-index:200;
+    display:flex; flex-direction:column;
+    background:rgba(7,7,9,.975);
+    color:#f3f0ea;
+    animation:lbIn .24s ease both;
+  }
+  @keyframes lbIn{ from{ opacity:0; } to{ opacity:1; } }
+  .lb-progress{ position:absolute; top:0; left:0; right:0; height:2px; z-index:6; background:rgba(255,255,255,.08); opacity:0; transition:opacity .3s ease; }
+  .lightbox.playing .lb-progress{ opacity:1; }
+  .lb-progress-bar{ height:100%; width:0%; background:#d6b47c; }
+  .lb-top{
+    position:relative; z-index:4; display:flex; align-items:center; justify-content:space-between; gap:16px;
+    padding:16px 24px;
+  }
+  .lb-counter{
+    display:flex; align-items:baseline; gap:7px; min-width:120px;
+    font-family:var(--font-serif); font-size:19px; letter-spacing:.03em; font-variant-numeric:tabular-nums;
+  }
+  .lb-counter .lb-slash{ color:rgba(255,255,255,.3); font-size:14px; }
+  .lb-counter #lbTotal{ font-family:var(--font-sans); font-size:12.5px; color:rgba(255,255,255,.45); letter-spacing:.06em; }
+  .lb-cat{ display:flex; align-items:center; gap:9px; font-size:12.5px; letter-spacing:.1em; text-transform:uppercase; color:#d8d3c9; }
+  .lb-cat .cat-dot{ width:7px; height:7px; border-radius:50%; background:#d6b47c; flex:none; }
+  .lb-actions{ display:flex; align-items:center; justify-content:flex-end; gap:8px; min-width:120px; }
+  .lb-btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    height:36px; padding:0 15px; border:1px solid rgba(255,255,255,.18); border-radius:99px;
+    background:rgba(255,255,255,.05); color:#e9e5dd;
+    font-size:12px; letter-spacing:.05em; white-space:nowrap;
+    transition:background-color .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
+  }
+  .lb-btn:hover{ background:rgba(255,255,255,.13); }
+  .lb-btn:active{ transform:scale(.97); }
+  .lb-btn.active{ background:#d6b47c; border-color:#d6b47c; color:#1b1405; font-weight:700; }
+  .lb-btn svg{ width:13px; height:13px; flex:none; }
+  .lb-btn.icon-only{ width:36px; padding:0; }
+  .lb-stage{
+    position:relative; flex:1; min-height:0; min-width:0;
+    display:flex; align-items:center; justify-content:center;
+    padding:4px 92px 10px;
+    user-select:none; -webkit-user-select:none;
+  }
+  .lb-img{
+    max-width:100%; max-height:100%; width:auto; height:auto; object-fit:contain;
+    border-radius:2px; box-shadow:0 30px 90px rgba(0,0,0,.65);
+    opacity:0; transition:opacity .35s ease;
+  }
+  .lb-img.shown{ opacity:1; }
+  .lb-img.fail{ display:none; }
+  #lbImg.lb-small-card{ max-height:55vh; max-width:62vw; }
+  .lb-spinner{
+    position:absolute; top:50%; left:50%; width:36px; height:36px; margin:-18px 0 0 -18px;
+    border-radius:50%; border:2px solid rgba(255,255,255,.16); border-top-color:#d6b47c;
+    animation:spin .85s linear infinite;
+  }
+  .lb-stage.loaded .lb-spinner{ display:none; }
+  @keyframes spin{ to{ transform:rotate(360deg); } }
+  .lb-missing{
+    position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px;
+    padding:24px; text-align:center; color:#b7b1a7; font-size:13px; line-height:1.6;
+  }
+  .lb-missing svg{ width:34px; height:34px; opacity:.5; }
+  .lb-missing strong{ font-size:15px; color:#f3f0ea; letter-spacing:.02em; }
+  .lb-missing small{ max-width:460px; font-size:11.5px; color:rgba(255,255,255,.45); }
+  .lb-missing .lb-btn{ margin-top:4px; }
+  .lb-nav{
+    position:absolute; top:calc(50% - 24px); transform:translateY(-50%); z-index:7;
+    width:50px; height:50px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.17); color:#f3f0ea;
+    -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px);
+    transition:background-color .2s ease, transform .2s ease;
+  }
+  .lb-nav:hover{ background:rgba(255,255,255,.16); transform:translateY(-50%) scale(1.06); }
+  .lb-nav:active{ transform:translateY(-50%) scale(.96); }
+  .lb-nav svg{ width:19px; height:19px; }
+  .lb-prev{ left:24px; }
+  .lb-next{ right:24px; }
+  .lb-caption{
+    position:relative; z-index:4;
+    display:flex; flex-direction:column; align-items:center; gap:7px;
+    padding:14px 24px 20px; text-align:center;
+    border-top:1px solid rgba(255,255,255,.07);
+  }
+  .lb-cap-main{ display:flex; align-items:baseline; justify-content:center; flex-wrap:wrap; gap:6px 14px; font-size:13px; letter-spacing:.05em; color:#e8e4dc; }
+  .lb-no{ font-family:var(--font-serif); font-size:17px; color:#d6b47c; letter-spacing:.05em; }
+  .lb-uploaded{ font-size:12px; font-weight:700; letter-spacing:.06em; color:#f3f0ea; font-variant-numeric:tabular-nums; }
+  .lb-upload-note{ font-size:10.5px; letter-spacing:.03em; color:rgba(255,255,255,.32); }
+  .lb-orig{ font-size:12px; letter-spacing:.02em; color:rgba(255,255,255,.55); word-break:break-all; max-width:920px; }
+  .lb-hint{ font-size:10.5px; letter-spacing:.08em; color:rgba(255,255,255,.28); margin-top:3px; }
+  .lb-hint kbd{ background:rgba(255,255,255,.07); border-color:rgba(255,255,255,.18); color:rgba(255,255,255,.5); }
+
+  /* ============ Toast ============ */
+  .toast{
+    position:fixed; left:50%; bottom:28px; transform:translate(-50%, 16px); z-index:400;
+    padding:12px 22px; border-radius:99px; max-width:calc(100vw - 36px);
+    background:#f3f0ea; color:#161513; font-size:13px; line-height:1.45; text-align:center;
+    box-shadow:0 18px 44px rgba(0,0,0,.38);
+    opacity:0; pointer-events:none;
+    transition:opacity .3s ease, transform .3s ease;
+  }
+  .toast.show{ opacity:1; transform:translate(-50%, 0); }
+
+  /* ============ Discipline switcher (Commercial Photography ↔ Fine Art) ============ */
+  .disc-switch{
+    display:inline-flex; align-items:center; gap:4px;
+    padding:4px;
+    border:1px solid var(--line-2); border-radius:99px;
+    background:var(--pill);
+  }
+  .disc-btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    height:34px; padding:0 16px; border-radius:99px;
+    font-size:11.5px; font-weight:800; letter-spacing:.09em; text-transform:uppercase;
+    color:var(--text-2); white-space:nowrap;
+    transition:color .2s ease, background-color .25s ease, box-shadow .25s ease, transform .2s ease;
+  }
+  .disc-btn .disc-dot{ width:6px; height:6px; border-radius:50%; background:var(--accent-orange); flex:none; opacity:.95; transition:background-color .2s ease; }
+  .disc-btn:hover{ color:var(--text); background:var(--pill); }
+  .disc-btn:active{ transform:scale(.98); }
+  .disc-btn.active{ background:var(--accent-orange); color:var(--accent-orange-ink); box-shadow:0 3px 16px rgba(255,122,26,.38); }
+  .disc-btn.active:hover{ background:var(--accent-orange); color:var(--accent-orange-ink); }
+  .disc-btn.active .disc-dot{ background:var(--accent-orange-ink); }
+  .disc-btn:focus-visible{ outline-offset:2px; }
+
+  /* big hero page-switcher */
+  .disc-switch--hero{
+    display:inline-grid; grid-template-columns:1fr 1fr; align-items:stretch;
+    padding:5px; gap:5px; margin-bottom:28px;
+    background:rgba(0,0,0,.28);
+    box-shadow:0 14px 40px rgba(0,0,0,.28);
+    animation:fadeUp .7s cubic-bezier(.2,.7,.2,1) both;
+  }
+  [data-theme="light"] .disc-switch--hero{ background:rgba(255,255,255,.55); box-shadow:0 12px 32px rgba(40,30,10,.09); }
+  .disc-switch--hero .disc-btn{ height:52px; padding:0 22px; gap:12px; width:100%; justify-content:flex-start; }
+  .disc-switch--hero .disc-btn .disc-dot{ width:8px; height:8px; }
+  .disc-switch--hero .disc-txt{ display:flex; flex-direction:column; align-items:flex-start; gap:4px; line-height:1.05; text-align:left; }
+  .disc-switch--hero .disc-name{ font-size:13.5px; font-weight:800; letter-spacing:.09em; }
+  .disc-switch--hero .disc-note{ font-size:9.5px; font-weight:600; letter-spacing:.14em; color:var(--text-3); }
+  .disc-switch--hero .disc-btn.active .disc-note{ color:var(--accent-orange-ink); opacity:.78; }
+
+  /* Fine Art section tone */
+  body[data-discipline="fineart"]{ --hero-glow: rgba(206,200,188,.10); }
+  [data-theme="light"] body[data-discipline="fineart"]{ --hero-glow: rgba(150,140,120,.14); }
+  body[data-discipline="fineart"] .hero-photo{ filter:grayscale(1) contrast(1.06); }
+  .hero.disc-fade .hero-kicker, .hero.disc-fade .hero-title, .hero.disc-fade .hero-sub, .hero.disc-fade .hero-stats{ animation:fadeUp .45s cubic-bezier(.2,.7,.2,1) both; }
+  .gallery-wrap.disc-fade #grid{ animation:discFade .4s ease both; }
+  @keyframes discFade{ from{ opacity:0; transform:translateY(8px); } to{ opacity:1; transform:none; } }
+
+  /* ============ Responsive ============ */
+  @media (max-width: 1439px){
+    .controls-inner{ flex-direction:column; align-items:stretch; gap:10px; }
+    .filters{ flex:none; }
+    .toolbar{ justify-content:flex-end; }
+  }
+  @media (max-width: 960px){
+    :root{ --topbar-h:56px; }
+    .topbar-inner{ padding:0 16px; }
+    .brand-sub{ display:none; }
+    .view-count{ display:none; }
+    .hero-inner{ padding:56px 18px 34px; }
+    .hero-stats{ padding:0 18px 36px; gap:24px; }
+    .about-modal{ padding:14px; }
+    .about-dialog{ max-height:calc(100vh - 28px); }
+    .about-card{ grid-template-columns:1fr; gap:28px; padding:32px 24px 34px; }
+    .about-body{ gap:24px; }
+    .hero-photo{ width:58%; right:-6%; }
+    .controls-inner{ padding:10px 16px; flex-direction:column; align-items:stretch; gap:10px; }
+    .filters{ flex:none; flex-wrap:nowrap; overflow-x:auto; scroll-snap-type:x proximity; scrollbar-width:none; -ms-overflow-style:none; }
+    .filters::-webkit-scrollbar{ display:none; }
+    .toolbar{ justify-content:flex-end; }
+    .gallery-wrap{ padding:24px 16px 64px; }
+    .banner{ padding:0 16px; }
+    .footer-inner{ padding:30px 18px 40px; }
+    .lb-stage{ padding:4px 14px 8px; }
+    .lb-nav{ width:42px; height:42px; }
+    .lb-prev{ left:8px; }
+    .lb-next{ right:8px; }
+    .lb-top{ flex-wrap:wrap; justify-content:center; gap:8px 16px; padding:12px 14px; }
+    .lb-counter, .lb-actions{ min-width:0; }
+    .lb-caption{ padding:10px 14px 16px; }
+  }
+  @media (max-width: 560px){
+    .disc-switch--hero{ display:grid; grid-template-columns:1fr; width:100%; border-radius:24px; margin-bottom:24px; }
+    .disc-switch--hero .disc-btn{ height:46px; padding:0 16px; justify-content:flex-start; }
+    .disc-switch--hero .disc-name{ font-size:12.5px; }
+    .tool-btn .btn-text{ display:none; }
+    .tool-btn:not(.icon-only){ width:36px; padding:0; }
+    .brand-name{ font-size:13px; }
+    .topbar-about{ height:32px; padding:0 10px; font-size:11.5px; }
+    .hero-stats{ gap:18px; }
+    .seg-btn{ padding:0 11px; }
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    *, *::before, *::after{ animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
+  }
+</style>
+</head>
+<body id="top">
+<!-- portfolio-opt build: gallery cards load thumbs/ ; originals load only in the lightbox. -->
+<a class="skip-link" href="#gallery">Skip to gallery</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#top" class="brand" aria-label="Joo Jaehong · Commercial Photography — back to top">
+      <span class="brand-mark" aria-hidden="true">J</span>
+      <span class="brand-text">
+        <span class="brand-name">Joo Jaehong</span>
+        <span class="brand-sub" id="brandSub">Commercial Photography</span>
+      </span>
+    </a>
+    <div class="topbar-tools">
+      <span class="view-count" id="toolbarCount"><b>399</b> Works</span>
+      <button type="button" class="topbar-about" id="aboutBtn" aria-haspopup="dialog" aria-controls="aboutModal">About &amp; Contact</button>
+      <button type="button" class="tool-btn" data-pick-folder title="Load photos from a folder on this computer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/></svg>
+        <span class="btn-text">Select Folder</span>
+      </button>
+      <button type="button" class="tool-btn" id="themeBtn" aria-label="Switch to light mode" title="Switch to light mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.3M12 19.2v2.3M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.3M19.2 12h2.3M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 14.6A8.3 8.3 0 0 1 9.4 3.8a8.3 8.3 0 1 0 10.8 10.8z"/></svg>
+        <span class="btn-text" id="themeLabel">Dark</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="heroSection" aria-label="Title">
+  <div class="hero-bg" id="heroBg" aria-hidden="true">
+    <img class="hero-photo" id="heroPhoto" src="./thumbs/시계·주얼리/20070305_시계_02.webp" alt="" decoding="async" draggable="false">
+  </div>
+  <div class="hero-inner">
+    <div class="disc-switch disc-switch--hero" role="tablist" aria-label="Portfolio section">
+      <button type="button" class="disc-btn active" id="discCommercial" role="tab" aria-selected="true" tabindex="0" data-disc="commercial"><span class="disc-dot" aria-hidden="true"></span><span class="disc-txt"><span class="disc-name">Commercial</span><span class="disc-note">Advertising Archive · 399 Works</span></span></button>
+      <button type="button" class="disc-btn" id="discFineart" role="tab" aria-selected="false" tabindex="-1" data-disc="fineart"><span class="disc-dot" aria-hidden="true"></span><span class="disc-txt"><span class="disc-name">Fine Art</span><span class="disc-note">6 Categories · 218 Works</span></span></button>
+    </div>
+    <p class="hero-kicker" id="heroKicker">Selected Works · Advertising Photography</p>
+    <h1 class="hero-title"><span class="hero-name">Joo Jaehong</span> <span class="hero-tail"><span class="hero-dot" aria-hidden="true">·</span> <span class="hero-script" id="heroScript">Commercial Photography</span></span></h1>
+    <p class="hero-sub" id="heroSub">Advertising Photography Archive · Since 1997 · 399 Works</p>
+  </div>
+  <div class="hero-stats" id="heroStats">
+    <div class="stat"><span class="stat-num">399</span><span class="stat-label">Works</span></div>
+    <div class="stat"><span class="stat-num">8</span><span class="stat-label">Categories</span></div>
+    <div class="stat"><span class="stat-num">Since 1997</span><span class="stat-label">Years</span></div>
+  </div>
+</section>
+
+<div class="controls" id="controls">
+  <div class="controls-inner">
+    <nav class="filters" id="filters" aria-label="Category filter"></nav>
+    <div class="toolbar">
+      <div class="seg" role="group" aria-label="Thumbnail size">
+        <button type="button" class="seg-btn" data-size="large" aria-pressed="false">Large</button>
+        <button type="button" class="seg-btn" data-size="medium" aria-pressed="true">Medium</button>
+        <button type="button" class="seg-btn" data-size="compact" aria-pressed="false">Compact</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="banner" id="banner" hidden>
+  <div class="banner-inner">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 2.6 17.2A2 2 0 0 0 4.3 20h15.4a2 2 0 0 0 1.7-2.8L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>
+    <div class="banner-text"><b>Some photos could not be loaded.</b> Place <b>index.html</b> inside the <b>업스케일_분류</b> folder, right next to the 8 category folders — or select the folder manually.</div>
+    <div class="banner-actions">
+      <button type="button" class="tool-btn" data-pick-folder>Select Folder</button>
+      <button type="button" class="tool-btn" id="bannerClose">Dismiss</button>
+    </div>
+  </div>
+</div>
+
+<main class="gallery-wrap" id="gallery">
+  <div class="section-head" id="sectionHead">
+    <h2 class="section-title" id="sectionTitle">All Works</h2>
+    <p class="section-count" id="sectionCount">399 Works</p>
+  </div>
+  <div class="grid" id="grid" aria-live="polite"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-title" id="footerTitle">Joo Jaehong · Commercial Photography</p>
+    <p class="footer-note" id="footerNote">Advertising Photography Archive · Since 1997 · 399 Works — Offline portfolio for classroom presentation. Click any photo to view it full screen. Use <kbd>←</kbd> <kbd>→</kbd> to browse, <kbd>Space</kbd> for slideshow, <kbd>Esc</kbd> to close. Dates marked “Uploaded” come from the original Naver Blog filenames and are not necessarily when the photo was taken.</p>
+    <p class="footer-visitors" id="footerVisitors" hidden title="Total visits to this site">
+      <span class="footer-visitors-dot" aria-hidden="true"></span>
+      <span class="footer-visitors-label">Visitors</span>
+      <span class="footer-visitors-sep" aria-hidden="true">·</span>
+      <span class="footer-visitors-num" id="footerVisitorCount">0</span>
+    </p>
+  </div>
+</footer>
+
+<!-- ============ Lightbox ============ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <div class="lb-progress" aria-hidden="true"><div class="lb-progress-bar" id="lbProgress"></div></div>
+  <div class="lb-top">
+    <div class="lb-counter"><span id="lbPos">1</span><span class="lb-slash">/</span><span id="lbTotal">399</span></div>
+    <div class="lb-cat"><span class="cat-dot" id="lbDot"></span><span id="lbCat">Shoes &amp; Bags</span></div>
+    <div class="lb-actions">
+      <button type="button" class="lb-btn" id="lbPlay" aria-pressed="false" aria-label="Start slideshow (Space)">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l11-6.8a.8.8 0 0 0 0-1.4l-11-6.8A.8.8 0 0 0 8 5.2z"/></svg>
+        <span id="lbPlayLabel">Slideshow</span>
+      </button>
+      <button type="button" class="lb-btn icon-only" id="lbClose" aria-label="Close (Esc)" title="Close (Esc)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+  <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photo (Left arrow)" title="Previous (←)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <div class="lb-stage" id="lbStage">
+    <div class="lb-spinner" aria-hidden="true"></div>
+    <img class="lb-img" id="lbImg" alt="" draggable="false">
+    <div class="lb-missing" id="lbMissing" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+      <strong>Image not found</strong>
+      <span id="lbMissingText">Couldn't load this photo from its folder.</span>
+      <button type="button" class="lb-btn" data-pick-folder>Select Folder</button>
+      <small>Keep index.html inside the 업스케일_분류 folder next to the 8 category folders, or select the folder manually.</small>
+    </div>
+  </div>
+  <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Next photo (Right arrow)" title="Next (→)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+  <div class="lb-caption">
+    <div class="lb-cap-main">
+      <span class="lb-no" id="lbNo">No. 001</span>
+      <span class="lb-uploaded" id="lbUploaded" title="Naver Blog upload date from the original filename — not necessarily the shoot date">Uploaded 2006.07.28</span>
+    </div>
+    <div class="lb-orig" id="lbOrig">—</div>
+    <div class="lb-upload-note" id="lbUploadNote">Upload dates come from the original Naver Blog filenames — not necessarily when the photo was taken.</div>
+    <div class="lb-hint"><kbd>←</kbd> <kbd>→</kbd> Navigate &nbsp;·&nbsp; <kbd>Space</kbd> Slideshow &nbsp;·&nbsp; <kbd>Esc</kbd> Close</div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ============ About & Contact modal ============ -->
+<div class="about-modal" id="aboutModal" role="dialog" aria-modal="true" aria-labelledby="aboutHeading" hidden>
+  <div class="about-backdrop"></div>
+  <div class="about-dialog" role="document">
+    <button type="button" class="about-close" id="aboutClose" aria-label="Close (Esc)" title="Close (Esc)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="about-card">
+      <div class="about-head">
+        <p class="about-kicker">Profile &amp; Contact</p>
+        <h2 class="about-name" id="aboutHeading">Joo Jaehong</h2>
+        
+      </div>
+      <div class="about-body">
+        <div class="about-block">
+          <h3 class="about-label">약력</h3>
+          <ul class="about-bio" aria-label="약력">
+            <li>홍익대학교 졸업</li>
+            <li>중앙대학교 사진과 졸업</li>
+            <li>중앙대학교 대학원 사진과 졸업</li>
+            <li>스튜디오 스타일 대표</li>
+            <li>현재 중앙대학교 겸임교수</li>
+          </ul>
+        </div>
+        <div class="about-block">
+          <h3 class="about-label">Contact</h3>
+          <ul class="about-contact" aria-label="Contact">
+            <li><a href="mailto:fotojoo@gmail.com">Contact · fotojoo@gmail.com</a></li>
+            <li><a href="https://www.instagram.com/a_white_balloon_in_the_bluesky/" target="_blank" rel="noopener noreferrer">Instagram · @a_white_balloon_in_the_bluesky</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<input type="file" id="folderInput" webkitdirectory multiple hidden>
+
+<script>
+/* ============================================================
+   Data — 399 works (Commercial Photography, 8 folders kept in Korean
+   because they match the real paths on disk: ./{folder}/{name}) + Fine Art
+   (Families, Animal Cards, Forgotten Amusement Park, Polaroid Notes, Landscape, Ink).
+   ============================================================ */
+var CATEGORIES = [
+  {
+    "key": "구두·가방",
+    "label": "Shoes & Bags",
+    "color": "#c8a27c",
+    "count": 37
+  },
+  {
+    "key": "시계·주얼리",
+    "label": "Watches & Jewelry",
+    "color": "#d8bf85",
+    "count": 154
+  },
+  {
+    "key": "화장품",
+    "label": "Cosmetics",
+    "color": "#d9a0a0",
+    "count": 72
+  },
+  {
+    "key": "인물",
+    "label": "Portrait",
+    "color": "#9fb4c9",
+    "count": 58
+  },
+  {
+    "key": "가전제품",
+    "label": "Home Appliances",
+    "color": "#93b8b2",
+    "count": 15
+  },
+  {
+    "key": "인테리어",
+    "label": "Interior",
+    "color": "#b3ab9a",
+    "count": 16
+  },
+  {
+    "key": "요리",
+    "label": "Culinary",
+    "color": "#c99d6b",
+    "count": 18
+  },
+  {
+    "key": "기타",
+    "label": "Others",
+    "color": "#9d99ad",
+    "count": 29
+  }
+];
+var WORKS = [[1,"구두·가방","20060728_aa_01.jpg","2006.07.28","[bag and shoes]_20060728_aa_01.jpg"],[2,"구두·가방","20060728_aa_02.jpg","2006.07.28","[bag and shoes]_20060728_aa_02.jpg"],[3,"구두·가방","20060728_aa_03.jpg","2006.07.28","[bag and shoes]_20060728_aa_03.jpg"],[4,"구두·가방","20060728_aa_04.jpg","2006.07.28","[bag and shoes]_20060728_aa_04.jpg"],[5,"구두·가방","20060728_aa_05.jpg","2006.07.28","[bag and shoes]_20060728_aa_05.jpg"],[6,"구두·가방","20060808_luxury_01.jpg","2006.08.08","[bag and shoes]_20060808_luxury_01.jpg"],[7,"구두·가방","20060912_오뜨웨딩_01.jpg","2006.09.12","[bag and shoes]_20060912_오뜨웨딩_01.jpg"],[8,"구두·가방","20061017_bag_shoes_01.jpg","2006.10.17","[bag and shoes]_20061017_bag_shoes_01.jpg"],[9,"구두·가방","20061017_bag_shoes_02.jpg","2006.10.17","[bag and shoes]_20061017_bag_shoes_02.jpg"],[10,"구두·가방","20061017_bag_shoes_03.jpg","2006.10.17","[bag and shoes]_20061017_bag_shoes_03.jpg"],[11,"구두·가방","20061017_bag_shoes_04.jpg","2006.10.17","[bag and shoes]_20061017_bag_shoes_04.jpg"],[12,"구두·가방","20061017_가방_01.jpg","2006.10.17","[bag and shoes]_20061017_가방_01.jpg"],[13,"구두·가방","20061017_가방_02.jpg","2006.10.17","[bag and shoes]_20061017_가방_02.jpg"],[14,"구두·가방","20070326_가방_01.jpg","2007.03.26","[bag and shoes]_20070326_가방_01.jpg"],[15,"구두·가방","20070911_스톤플라이_01.jpg","2007.09.11","[bag and shoes]_20070911_스톤플라이_01.jpg"],[16,"구두·가방","20070911_스톤플라이_02.jpg","2007.09.11","[bag and shoes]_20070911_스톤플라이_02.jpg"],[17,"구두·가방","20070920_bag_01.jpg","2007.09.20","[bag and shoes]_20070920_bag_01.jpg"],[18,"구두·가방","20070920_bag_02.jpg","2007.09.20","[bag and shoes]_20070920_bag_02.jpg"],[19,"구두·가방","20070920_bag_03.jpg","2007.09.20","[bag and shoes]_20070920_bag_03.jpg"],[20,"구두·가방","20070920_bag_04.jpg","2007.09.20","[bag and shoes]_20070920_bag_04.jpg"],[21,"구두·가방","20080128_a_01.jpg","2008.01.28","[bag and shoes]_20080128_a_01.jpg"],[22,"구두·가방","20080325_ㅁ_01.jpg","2008.03.25","[bag and shoes]_20080325_ㅁ_01.jpg"],[23,"구두·가방","20080325_ㅁ_02.jpg","2008.03.25","[bag and shoes]_20080325_ㅁ_02.jpg"],[24,"구두·가방","20080728_가방_01.jpg","2008.07.28","[bag and shoes]_20080728_가방_01.jpg"],[25,"구두·가방","20080728_가방_02.jpg","2008.07.28","[bag and shoes]_20080728_가방_02.jpg"],[26,"구두·가방","20080728_가방_03.jpg","2008.07.28","[bag and shoes]_20080728_가방_03.jpg"],[27,"구두·가방","20080728_가방_04.jpg","2008.07.28","[bag and shoes]_20080728_가방_04.jpg"],[28,"구두·가방","20080728_가방_05.jpg","2008.07.28","[bag and shoes]_20080728_가방_05.jpg"],[29,"구두·가방","20080929_가방_01.jpg","2008.09.29","[bag and shoes]_20080929_가방_01.jpg"],[30,"구두·가방","20080929_가방_02.jpg","2008.09.29","[bag and shoes]_20080929_가방_02.jpg"],[31,"구두·가방","20080929_가방_03.jpg","2008.09.29","[bag and shoes]_20080929_가방_03.jpg"],[32,"가전제품","20051031_제목없음_01.jpg","2005.10.31","[가전]_20051031_제목없음_01.jpg"],[33,"가전제품","20051031_제목없음_02.jpg","2005.10.31","[가전]_20051031_제목없음_02.jpg"],[34,"가전제품","20051031_제목없음_03.jpg","2005.10.31","[가전]_20051031_제목없음_03.jpg"],[35,"가전제품","20051031_제목없음_04.jpg","2005.10.31","[가전]_20051031_제목없음_04.jpg"],[36,"가전제품","20051031_제목없음_05.jpg","2005.10.31","[가전]_20051031_제목없음_05.jpg"],[37,"가전제품","20051031_제목없음_06.jpg","2005.10.31","[가전]_20051031_제목없음_06.jpg"],[38,"가전제품","20051031_제목없음_07.jpg","2005.10.31","[가전]_20051031_제목없음_07.jpg"],[39,"가전제품","20080325_b_and_o_01.jpg","2008.03.25","[가전]_20080325_b_and_o_01.jpg"],[40,"가전제품","20080325_b_and_o_02.jpg","2008.03.25","[가전]_20080325_b_and_o_02.jpg"],[41,"가전제품","20080325_b_and_o_03.jpg","2008.03.25","[가전]_20080325_b_and_o_03.jpg"],[42,"가전제품","20081001_lg_핸드폰_01.jpg","2008.10.01","[가전]_20081001_lg_핸드폰_01.jpg"],[43,"가전제품","20081001_lg_핸드폰_02.jpg","2008.10.01","[가전]_20081001_lg_핸드폰_02.jpg"],[44,"인테리어","20051031_제목없음_01.jpg","2005.10.31","[리빙]_20051031_제목없음_01.jpg"],[45,"인테리어","20051031_제목없음_02.jpg","2005.10.31","[리빙]_20051031_제목없음_02.jpg"],[46,"인테리어","20051031_제목없음_03.jpg","2005.10.31","[리빙]_20051031_제목없음_03.jpg"],[47,"인테리어","20051031_제목없음_04.jpg","2005.10.31","[리빙]_20051031_제목없음_04.jpg"],[48,"인테리어","20051031_제목없음_05.jpg","2005.10.31","[리빙]_20051031_제목없음_05.jpg"],[49,"인테리어","20051031_제목없음_06.jpg","2005.10.31","[리빙]_20051031_제목없음_06.jpg"],[50,"인테리어","20051031_제목없음_07.jpg","2005.10.31","[리빙]_20051031_제목없음_07.jpg"],[51,"인테리어","20060915_쌍동이_01.jpg","2006.09.15","[리빙]_20060915_쌍동이_01.jpg"],[52,"인테리어","20061017_나무소품을_촬영했습니다_01.jpg","2006.10.17","[리빙]_20061017_나무소품을_촬영했습니다_01.jpg"],[53,"인테리어","20070425_테이블세팅_01.jpg","2007.04.25","[리빙]_20070425_테이블세팅_01.jpg"],[54,"인테리어","20070425_테이블세팅_02.jpg","2007.04.25","[리빙]_20070425_테이블세팅_02.jpg"],[55,"인테리어","20090326_패션_악세서리_01.jpg","2009.03.26","[리빙]_20090326_패션_악세서리_01.jpg"],[56,"인테리어","20090326_패션_악세서리_02.jpg","2009.03.26","[리빙]_20090326_패션_악세서리_02.jpg"],[57,"인테리어","20090326_패션_악세서리_03.jpg","2009.03.26","[리빙]_20090326_패션_악세서리_03.jpg"],[58,"인테리어","20090326_패션_악세서리_04.jpg","2009.03.26","[리빙]_20090326_패션_악세서리_04.jpg"],[59,"인테리어","20090930_부케_01.jpg","2009.09.30","[리빙]_20090930_부케_01.jpg"],[60,"요리","20051031_제목없음_01.jpg","2005.10.31","[요리]_20051031_제목없음_01.jpg"],[61,"요리","20051031_제목없음_02.jpg","2005.10.31","[요리]_20051031_제목없음_02.jpg"],[62,"요리","20051031_제목없음_03.jpg","2005.10.31","[요리]_20051031_제목없음_03.jpg"],[63,"요리","20051031_제목없음_04.jpg","2005.10.31","[요리]_20051031_제목없음_04.jpg"],[64,"요리","20051031_제목없음_05.jpg","2005.10.31","[요리]_20051031_제목없음_05.jpg"],[65,"요리","20051031_제목없음_06.jpg","2005.10.31","[요리]_20051031_제목없음_06.jpg"],[66,"요리","20051101_제목없음_01.jpg","2005.11.01","[요리]_20051101_제목없음_01.jpg"],[67,"요리","20051101_제목없음_02.jpg","2005.11.01","[요리]_20051101_제목없음_02.jpg"],[68,"요리","20051101_제목없음_03.jpg","2005.11.01","[요리]_20051101_제목없음_03.jpg"],[69,"요리","20061104_도너츠_01.jpg","2006.11.04","[요리]_20061104_도너츠_01.jpg"],[70,"요리","20070517_느리게걷기_01.jpg","2007.05.17","[요리]_20070517_느리게걷기_01.jpg"],[71,"요리","20070517_느리게걷기_02.jpg","2007.05.17","[요리]_20070517_느리게걷기_02.jpg"],[72,"요리","20070517_느리게걷기_03.jpg","2007.05.17","[요리]_20070517_느리게걷기_03.jpg"],[73,"요리","20070517_느리게걷기_04.jpg","2007.05.17","[요리]_20070517_느리게걷기_04.jpg"],[74,"요리","20070517_느리게걷기_05.jpg","2007.05.17","[요리]_20070517_느리게걷기_05.jpg"],[75,"요리","20070517_느리게걷기_06.jpg","2007.05.17","[요리]_20070517_느리게걷기_06.jpg"],[76,"요리","20070517_느리게걷기_07.jpg","2007.05.17","[요리]_20070517_느리게걷기_07.jpg"],[77,"요리","20070517_느리게걷기_08.jpg","2007.05.17","[요리]_20070517_느리게걷기_08.jpg"],[78,"기타","20060102_제목없음_01.jpg","2006.01.02","[이미지]_20060102_제목없음_01.jpg"],[79,"기타","20060102_제목없음_02.jpg","2006.01.02","[이미지]_20060102_제목없음_02.jpg"],[80,"기타","20060102_제목없음_03.jpg","2006.01.02","[이미지]_20060102_제목없음_03.jpg"],[81,"기타","20060102_제목없음_04.jpg","2006.01.02","[이미지]_20060102_제목없음_04.jpg"],[82,"기타","20060102_제목없음_05.jpg","2006.01.02","[이미지]_20060102_제목없음_05.jpg"],[83,"기타","20060102_제목없음_06.jpg","2006.01.02","[이미지]_20060102_제목없음_06.jpg"],[84,"기타","20060102_제목없음_07.jpg","2006.01.02","[이미지]_20060102_제목없음_07.jpg"],[85,"기타","20060728_f_01.jpg","2006.07.28","[이미지]_20060728_f_01.jpg"],[86,"기타","20060728_s_01.jpg","2006.07.28","[이미지]_20060728_s_01.jpg"],[87,"기타","20060728_s_02.jpg","2006.07.28","[이미지]_20060728_s_02.jpg"],[88,"기타","20060728_s_03.jpg","2006.07.28","[이미지]_20060728_s_03.jpg"],[89,"기타","20060728_s_04.jpg","2006.07.28","[이미지]_20060728_s_04.jpg"],[90,"기타","20060728_s_05.jpg","2006.07.28","[이미지]_20060728_s_05.jpg"],[91,"기타","20060728_s_06.jpg","2006.07.28","[이미지]_20060728_s_06.jpg"],[92,"기타","20060804_d_01.jpg","2006.08.04","[이미지]_20060804_d_01.jpg"],[93,"기타","20060804_d_02.jpg","2006.08.04","[이미지]_20060804_d_02.jpg"],[94,"기타","20060804_d_03.jpg","2006.08.04","[이미지]_20060804_d_03.jpg"],[95,"기타","20060804_타워팰리스_01.jpg","2006.08.04","[이미지]_20060804_타워팰리스_01.jpg"],[96,"기타","20060804_한강_유채밭_01.jpg","2006.08.04","[이미지]_20060804_한강_유채밭_01.jpg"],[97,"기타","20060807_space-c_01.jpg","2006.08.07","[이미지]_20060807_space-c_01.jpg"],[98,"기타","20060808_감귤_01.jpg","2006.08.08","[이미지]_20060808_감귤_01.jpg"],[99,"기타","20060818_부채_01.jpg","2006.08.18","[이미지]_20060818_부채_01.jpg"],[100,"기타","20060821_샤워기_01.jpg","2006.08.21","[이미지]_20060821_샤워기_01.jpg"],[101,"기타","20060912_제니스웰_01.jpg","2006.09.12","[이미지]_20060912_제니스웰_01.jpg"],[102,"기타","20061017_산화_01.jpg","2006.10.17","[이미지]_20061017_산화_01.jpg"],[103,"기타","20061108_코리아나화장박물관_스페이스씨_01.jpg","2006.11.08","[이미지]_20061108_코리아나화장박물관_스페이스씨_01.jpg"],[104,"기타","20061128_겨울_01.jpg","2006.11.28","[이미지]_20061128_겨울_01.jpg"],[105,"기타","20061128_겨울_02.jpg","2006.11.28","[이미지]_20061128_겨울_02.jpg"],[106,"기타","20070910_wine_01.jpg","2007.09.10","[이미지]_20070910_wine_01.jpg"],[107,"인물","20060102_제목없음_01.jpg","2006.01.02","[인물사진]_20060102_제목없음_01.jpg"],[108,"인물","20060102_제목없음_02.jpg","2006.01.02","[인물사진]_20060102_제목없음_02.jpg"],[109,"인물","20060102_제목없음_03.jpg","2006.01.02","[인물사진]_20060102_제목없음_03.jpg"],[110,"인물","20060821_버드와이져_01.jpg","2006.08.21","[인물사진]_20060821_버드와이져_01.jpg"],[111,"인물","20061016_model_01.jpg","2006.10.16","[인물사진]_20061016_model_01.jpg"],[112,"인물","20061016_model_02.jpg","2006.10.16","[인물사진]_20061016_model_02.jpg"],[113,"인물","20061016_model_03.jpg","2006.10.16","[인물사진]_20061016_model_03.jpg"],[114,"인물","20061016_model_04.jpg","2006.10.16","[인물사진]_20061016_model_04.jpg"],[115,"인물","20061016_model_05.jpg","2006.10.16","[인물사진]_20061016_model_05.jpg"],[116,"인물","20061016_model_06.jpg","2006.10.16","[인물사진]_20061016_model_06.jpg"],[118,"인물","20070305_불가리_01.jpg","2007.03.05","[인물사진]_20070305_불가리_01.jpg"],[119,"인물","20070305_웨딩_01.jpg","2007.03.05","[인물사진]_20070305_웨딩_01.jpg"],[120,"인물","20070305_웨딩_02.jpg","2007.03.05","[인물사진]_20070305_웨딩_02.jpg"],[121,"인물","20070305_웨딩_03.jpg","2007.03.05","[인물사진]_20070305_웨딩_03.jpg"],[122,"인물","20070305_패션_01.jpg","2007.03.05","[인물사진]_20070305_패션_01.jpg"],[123,"인물","20070305_패션_02.jpg","2007.03.05","[인물사진]_20070305_패션_02.jpg"],[124,"인물","20070731_제목없음_01.jpg","2007.07.31","[인물사진]_20070731_제목없음_01.jpg"],[125,"인물","20070731_제목없음_02.jpg","2007.07.31","[인물사진]_20070731_제목없음_02.jpg"],[126,"인물","20070731_제목없음_03.jpg","2007.07.31","[인물사진]_20070731_제목없음_03.jpg"],[127,"인물","20071102_q_01.jpg","2007.11.02","[인물사진]_20071102_q_01.jpg"],[128,"인물","20071102_q_02.jpg","2007.11.02","[인물사진]_20071102_q_02.jpg"],[129,"인물","20071102_q_03.jpg","2007.11.02","[인물사진]_20071102_q_03.jpg"],[130,"인물","20071203_윤정_01.jpg","2007.12.03","[인물사진]_20071203_윤정_01.jpg"],[131,"인물","20071203_윤정_02.jpg","2007.12.03","[인물사진]_20071203_윤정_02.jpg"],[132,"인물","20080610_a_01.jpg","2008.06.10","[인물사진]_20080610_a_01.jpg"],[133,"인물","20090401_웨딩_01.jpg","2009.04.01","[인물사진]_20090401_웨딩_01.jpg"],[134,"인물","20090401_웨딩_02.jpg","2009.04.01","[인물사진]_20090401_웨딩_02.jpg"],[135,"인물","20090401_웨딩_03.jpg","2009.04.01","[인물사진]_20090401_웨딩_03.jpg"],[136,"인물","20090401_웨딩_04.jpg","2009.04.01","[인물사진]_20090401_웨딩_04.jpg"],[137,"인물","20090518_silk_spice_01.jpg","2009.05.18","[인물사진]_20090518_silk_spice_01.jpg"],[138,"인물","20090521_국지연_01.jpg","2009.05.21","[인물사진]_20090521_국지연_01.jpg"],[140,"시계·주얼리","20051031_제목없음_40019075778_01.jpg","2005.10.31","[쥬얼리]_20051031_제목없음_40019075778_01.jpg"],[141,"시계·주얼리","20051031_제목없음_40019075804_01.jpg","2005.10.31","[쥬얼리]_20051031_제목없음_40019075804_01.jpg"],[142,"시계·주얼리","20051031_제목없음_40019076303_01.jpg","2005.10.31","[쥬얼리]_20051031_제목없음_40019076303_01.jpg"],[143,"시계·주얼리","20051031_제목없음_40019076303_02.jpg","2005.10.31","[쥬얼리]_20051031_제목없음_40019076303_02.jpg"],[144,"시계·주얼리","20051031_제목없음_40019076303_03.jpg","2005.10.31","[쥬얼리]_20051031_제목없음_40019076303_03.jpg"],[145,"시계·주얼리","20051031_제목없음_40019076303_04.jpg","2005.10.31","[쥬얼리]_20051031_제목없음_40019076303_04.jpg"],[146,"시계·주얼리","20051031_제목없음_40019076303_05.jpg","2005.10.31","[쥬얼리]_20051031_제목없음_40019076303_05.jpg"],[147,"시계·주얼리","20051031_제목없음_40019076303_06.jpg","2005.10.31","[쥬얼리]_20051031_제목없음_40019076303_06.jpg"],[148,"시계·주얼리","20051031_제목없음_40019076303_07.jpg","2005.10.31","[쥬얼리]_20051031_제목없음_40019076303_07.jpg"],[149,"시계·주얼리","20051101_제목없음_01.jpg","2005.11.01","[쥬얼리]_20051101_제목없음_01.jpg"],[150,"시계·주얼리","20051101_제목없음_02.jpg","2005.11.01","[쥬얼리]_20051101_제목없음_02.jpg"],[151,"시계·주얼리","20060725_a_01.jpg","2006.07.25","[쥬얼리]_20060725_a_01.jpg"],[152,"시계·주얼리","20060725_d_01.jpg","2006.07.25","[쥬얼리]_20060725_d_01.jpg"],[153,"시계·주얼리","20060725_d_02.jpg","2006.07.25","[쥬얼리]_20060725_d_02.jpg"],[154,"시계·주얼리","20060725_s_01.jpg","2006.07.25","[쥬얼리]_20060725_s_01.jpg"],[155,"시계·주얼리","20060725_x_01.jpg","2006.07.25","[쥬얼리]_20060725_x_01.jpg"],[156,"시계·주얼리","20060725_x_02.jpg","2006.07.25","[쥬얼리]_20060725_x_02.jpg"],[157,"시계·주얼리","20060725_x_03.jpg","2006.07.25","[쥬얼리]_20060725_x_03.jpg"],[158,"시계·주얼리","20060725_x_04.jpg","2006.07.25","[쥬얼리]_20060725_x_04.jpg"],[159,"시계·주얼리","20060725_x_05.jpg","2006.07.25","[쥬얼리]_20060725_x_05.jpg"],[160,"시계·주얼리","20060725_x_06.jpg","2006.07.25","[쥬얼리]_20060725_x_06.jpg"],[161,"시계·주얼리","20060725_x_07.jpg","2006.07.25","[쥬얼리]_20060725_x_07.jpg"],[162,"시계·주얼리","20060728_df_01.jpg","2006.07.28","[쥬얼리]_20060728_df_01.jpg"],[163,"시계·주얼리","20060728_df_02.jpg","2006.07.28","[쥬얼리]_20060728_df_02.jpg"],[164,"시계·주얼리","20060728_df_03.jpg","2006.07.28","[쥬얼리]_20060728_df_03.jpg"],[165,"시계·주얼리","20060728_df_04.jpg","2006.07.28","[쥬얼리]_20060728_df_04.jpg"],[166,"시계·주얼리","20060804_haute_wedding_01.jpg","2006.08.04","[쥬얼리]_20060804_haute_wedding_01.jpg"],[167,"시계·주얼리","20060804_haute_wedding_02.jpg","2006.08.04","[쥬얼리]_20060804_haute_wedding_02.jpg"],[168,"시계·주얼리","20060804_haute_wedding_03.jpg","2006.08.04","[쥬얼리]_20060804_haute_wedding_03.jpg"],[169,"시계·주얼리","20060808_럭셔리_01.jpg","2006.08.08","[쥬얼리]_20060808_럭셔리_01.jpg"],[170,"시계·주얼리","20060808_럭셔리_02.jpg","2006.08.08","[쥬얼리]_20060808_럭셔리_02.jpg"],[171,"시계·주얼리","20060808_럭셔리_03.jpg","2006.08.08","[쥬얼리]_20060808_럭셔리_03.jpg"],[172,"시계·주얼리","20060912_최우현주얼리연구소_-_01.jpg","2006.09.12","[쥬얼리]_20060912_최우현주얼리연구소_-_01.jpg"],[173,"시계·주얼리","20060925_미니골드_포스터_01.jpg","2006.09.25","[쥬얼리]_20060925_미니골드_포스터_01.jpg"],[174,"시계·주얼리","20061017_주얼리_01.jpg","2006.10.17","[쥬얼리]_20061017_주얼리_01.jpg"],[175,"시계·주얼리","20061114_주얼리_01.jpg","2006.11.14","[쥬얼리]_20061114_주얼리_01.jpg"],[176,"시계·주얼리","20061114_주얼리_02.jpg","2006.11.14","[쥬얼리]_20061114_주얼리_02.jpg"],[177,"시계·주얼리","20061114_주얼리_03.jpg","2006.11.14","[쥬얼리]_20061114_주얼리_03.jpg"],[178,"시계·주얼리","20061114_주얼리_04.jpg","2006.11.14","[쥬얼리]_20061114_주얼리_04.jpg"],[179,"시계·주얼리","20061114_주얼리_05.jpg","2006.11.14","[쥬얼리]_20061114_주얼리_05.jpg"],[180,"시계·주얼리","20061114_주얼리_06.jpg","2006.11.14","[쥬얼리]_20061114_주얼리_06.jpg"],[181,"시계·주얼리","20061114_주얼리_07.jpg","2006.11.14","[쥬얼리]_20061114_주얼리_07.jpg"],[182,"시계·주얼리","20061114_주얼리_08.jpg","2006.11.14","[쥬얼리]_20061114_주얼리_08.jpg"],[183,"시계·주얼리","20061114_주얼리_09.jpg","2006.11.14","[쥬얼리]_20061114_주얼리_09.jpg"],[184,"시계·주얼리","20061114_주얼리_10.jpg","2006.11.14","[쥬얼리]_20061114_주얼리_10.jpg"],[185,"시계·주얼리","20061114_주얼리_11.jpg","2006.11.14","[쥬얼리]_20061114_주얼리_11.jpg"],[186,"시계·주얼리","20061114_주얼리_12.jpg","2006.11.14","[쥬얼리]_20061114_주얼리_12.jpg"],[187,"시계·주얼리","20061114_주얼리_13.jpg","2006.11.14","[쥬얼리]_20061114_주얼리_13.jpg"],[188,"시계·주얼리","20061114_주얼리_14.jpg","2006.11.14","[쥬얼리]_20061114_주얼리_14.jpg"],[189,"시계·주얼리","20070305_시계_01.jpg","2007.03.05","[쥬얼리]_20070305_시계_01.jpg"],[190,"시계·주얼리","20070305_시계_02.jpg","2007.03.05","[쥬얼리]_20070305_시계_02.jpg"],[191,"시계·주얼리","20070326_eee_01.jpg","2007.03.26","[쥬얼리]_20070326_eee_01.jpg"],[192,"시계·주얼리","20070326_eee_02.jpg","2007.03.26","[쥬얼리]_20070326_eee_02.jpg"],[193,"시계·주얼리","20070625_시계_01.jpg","2007.06.25","[쥬얼리]_20070625_시계_01.jpg"],[194,"시계·주얼리","20070625_시계_02.jpg","2007.06.25","[쥬얼리]_20070625_시계_02.jpg"],[195,"시계·주얼리","20070625_시계_03.jpg","2007.06.25","[쥬얼리]_20070625_시계_03.jpg"],[196,"시계·주얼리","20070625_시계_04.jpg","2007.06.25","[쥬얼리]_20070625_시계_04.jpg"],[197,"시계·주얼리","20070625_시계_05.jpg","2007.06.25","[쥬얼리]_20070625_시계_05.jpg"],[198,"시계·주얼리","20070625_시계_06.jpg","2007.06.25","[쥬얼리]_20070625_시계_06.jpg"],[199,"시계·주얼리","20070625_시계_07.jpg","2007.06.25","[쥬얼리]_20070625_시계_07.jpg"],[200,"시계·주얼리","20070625_시계_08.jpg","2007.06.25","[쥬얼리]_20070625_시계_08.jpg"],[201,"시계·주얼리","20070731_tiffany_01.jpg","2007.07.31","[쥬얼리]_20070731_tiffany_01.jpg"],[202,"시계·주얼리","20070731_하트_01.jpg","2007.07.31","[쥬얼리]_20070731_하트_01.jpg"],[203,"시계·주얼리","20070731_하트_02.jpg","2007.07.31","[쥬얼리]_20070731_하트_02.jpg"],[204,"시계·주얼리","20070731_하트_03.jpg","2007.07.31","[쥬얼리]_20070731_하트_03.jpg"],[205,"시계·주얼리","20070731_하트_04.jpg","2007.07.31","[쥬얼리]_20070731_하트_04.jpg"],[206,"시계·주얼리","20070920_ㄴㄴ_01.jpg","2007.09.20","[쥬얼리]_20070920_ㄴㄴ_01.jpg"],[207,"시계·주얼리","20070920_ㄴㄴ_02.jpg","2007.09.20","[쥬얼리]_20070920_ㄴㄴ_02.jpg"],[208,"시계·주얼리","20070920_ㄴㄴ_03.jpg","2007.09.20","[쥬얼리]_20070920_ㄴㄴ_03.jpg"],[209,"시계·주얼리","20070920_ㄴㄴ_04.jpg","2007.09.20","[쥬얼리]_20070920_ㄴㄴ_04.jpg"],[210,"시계·주얼리","20080128_1_01.jpg","2008.01.28","[쥬얼리]_20080128_1_01.jpg"],[211,"시계·주얼리","20080128_1_02.jpg","2008.01.28","[쥬얼리]_20080128_1_02.jpg"],[212,"시계·주얼리","20080128_1_03.jpg","2008.01.28","[쥬얼리]_20080128_1_03.jpg"],[213,"시계·주얼리","20080128_q_01.jpg","2008.01.28","[쥬얼리]_20080128_q_01.jpg"],[214,"시계·주얼리","20080128_q_02.jpg","2008.01.28","[쥬얼리]_20080128_q_02.jpg"],[215,"시계·주얼리","20080128_q_03.jpg","2008.01.28","[쥬얼리]_20080128_q_03.jpg"],[216,"시계·주얼리","20080128_q_04.jpg","2008.01.28","[쥬얼리]_20080128_q_04.jpg"],[217,"시계·주얼리","20080325_ㅁ_01.jpg","2008.03.25","[쥬얼리]_20080325_ㅁ_01.jpg"],[218,"시계·주얼리","20080410_jewerly_01.jpg","2008.04.10","[쥬얼리]_20080410_jewerly_01.jpg"],[219,"시계·주얼리","20080410_jewerly_02.jpg","2008.04.10","[쥬얼리]_20080410_jewerly_02.jpg"],[220,"시계·주얼리","20080410_jewerly_03.jpg","2008.04.10","[쥬얼리]_20080410_jewerly_03.jpg"],[221,"시계·주얼리","20080410_jewerly_04.jpg","2008.04.10","[쥬얼리]_20080410_jewerly_04.jpg"],[222,"시계·주얼리","20080410_jewerly_05.jpg","2008.04.10","[쥬얼리]_20080410_jewerly_05.jpg"],[223,"시계·주얼리","20080415_rimm_01.jpg","2008.04.15","[쥬얼리]_20080415_rimm_01.jpg"],[224,"시계·주얼리","20080428_노블에셋_01.jpg","2008.04.28","[쥬얼리]_20080428_노블에셋_01.jpg"],[225,"시계·주얼리","20080428_노블에셋_02.jpg","2008.04.28","[쥬얼리]_20080428_노블에셋_02.jpg"],[226,"시계·주얼리","20080428_노블에셋_03.jpg","2008.04.28","[쥬얼리]_20080428_노블에셋_03.jpg"],[227,"시계·주얼리","20080428_노블에셋_04.jpg","2008.04.28","[쥬얼리]_20080428_노블에셋_04.jpg"],[228,"시계·주얼리","20080428_노블에셋_05.jpg","2008.04.28","[쥬얼리]_20080428_노블에셋_05.jpg"],[229,"시계·주얼리","20080428_노블에셋_06.jpg","2008.04.28","[쥬얼리]_20080428_노블에셋_06.jpg"],[230,"시계·주얼리","20080520_최우현교수님의_01.jpg","2008.05.20","[쥬얼리]_20080520_최우현교수님의_01.jpg"],[231,"시계·주얼리","20080520_최우현교수님의_02.jpg","2008.05.20","[쥬얼리]_20080520_최우현교수님의_02.jpg"],[232,"시계·주얼리","20080520_최우현교수님의_03.jpg","2008.05.20","[쥬얼리]_20080520_최우현교수님의_03.jpg"],[233,"시계·주얼리","20080520_최우현교수님의_04.jpg","2008.05.20","[쥬얼리]_20080520_최우현교수님의_04.jpg"],[234,"시계·주얼리","20080728_couple_watch_01.jpg","2008.07.28","[쥬얼리]_20080728_couple_watch_01.jpg"],[235,"시계·주얼리","20080728_couple_watch_02.jpg","2008.07.28","[쥬얼리]_20080728_couple_watch_02.jpg"],[236,"시계·주얼리","20080728_couple_watch_03.jpg","2008.07.28","[쥬얼리]_20080728_couple_watch_03.jpg"],[237,"시계·주얼리","20080728_couple_watch_04.jpg","2008.07.28","[쥬얼리]_20080728_couple_watch_04.jpg"],[238,"시계·주얼리","20080728_couple_watch_05.jpg","2008.07.28","[쥬얼리]_20080728_couple_watch_05.jpg"],[239,"시계·주얼리","20080728_couple_watch_06.jpg","2008.07.28","[쥬얼리]_20080728_couple_watch_06.jpg"],[240,"시계·주얼리","20080728_몽블랑_01.jpg","2008.07.28","[쥬얼리]_20080728_몽블랑_01.jpg"],[241,"시계·주얼리","20080728_몽블랑_02.jpg","2008.07.28","[쥬얼리]_20080728_몽블랑_02.jpg"],[242,"시계·주얼리","20080728_몽블랑_03.jpg","2008.07.28","[쥬얼리]_20080728_몽블랑_03.jpg"],[243,"시계·주얼리","20090122_웨딩쥬얼리_01.jpg","2009.01.22","[쥬얼리]_20090122_웨딩쥬얼리_01.jpg"],[244,"시계·주얼리","20090122_웨딩쥬얼리_02.jpg","2009.01.22","[쥬얼리]_20090122_웨딩쥬얼리_02.jpg"],[245,"시계·주얼리","20090122_웨딩쥬얼리_03.jpg","2009.01.22","[쥬얼리]_20090122_웨딩쥬얼리_03.jpg"],[246,"시계·주얼리","20090122_웨딩쥬얼리_04.jpg","2009.01.22","[쥬얼리]_20090122_웨딩쥬얼리_04.jpg"],[247,"시계·주얼리","20090122_웨딩쥬얼리_05.jpg","2009.01.22","[쥬얼리]_20090122_웨딩쥬얼리_05.jpg"],[248,"시계·주얼리","20090122_웨딩쥬얼리_06.jpg","2009.01.22","[쥬얼리]_20090122_웨딩쥬얼리_06.jpg"],[249,"시계·주얼리","20090122_웨딩쥬얼리_07.jpg","2009.01.22","[쥬얼리]_20090122_웨딩쥬얼리_07.jpg"],[250,"시계·주얼리","20090129_시계_01.jpg","2009.01.29","[쥬얼리]_20090129_시계_01.jpg"],[251,"시계·주얼리","20090129_시계_02.jpg","2009.01.29","[쥬얼리]_20090129_시계_02.jpg"],[252,"시계·주얼리","20090129_시계_03.jpg","2009.01.29","[쥬얼리]_20090129_시계_03.jpg"],[253,"시계·주얼리","20090129_시계_04.jpg","2009.01.29","[쥬얼리]_20090129_시계_04.jpg"],[254,"시계·주얼리","20090129_시계_05.jpg","2009.01.29","[쥬얼리]_20090129_시계_05.jpg"],[255,"시계·주얼리","20090326_시계_01.jpg","2009.03.26","[쥬얼리]_20090326_시계_01.jpg"],[256,"시계·주얼리","20090326_시계_02.jpg","2009.03.26","[쥬얼리]_20090326_시계_02.jpg"],[257,"시계·주얼리","20090326_시계_03.jpg","2009.03.26","[쥬얼리]_20090326_시계_03.jpg"],[258,"시계·주얼리","20090326_시계_04.jpg","2009.03.26","[쥬얼리]_20090326_시계_04.jpg"],[259,"시계·주얼리","20090805_시계화보_01.jpg","2009.08.05","[쥬얼리]_20090805_시계화보_01.jpg"],[260,"시계·주얼리","20090805_시계화보_02.jpg","2009.08.05","[쥬얼리]_20090805_시계화보_02.jpg"],[261,"시계·주얼리","20090805_시계화보_03.jpg","2009.08.05","[쥬얼리]_20090805_시계화보_03.jpg"],[262,"시계·주얼리","20090805_시계화보_04.jpg","2009.08.05","[쥬얼리]_20090805_시계화보_04.jpg"],[263,"시계·주얼리","20090805_시계화보_05.jpg","2009.08.05","[쥬얼리]_20090805_시계화보_05.jpg"],[264,"시계·주얼리","20090805_시계화보_06.jpg","2009.08.05","[쥬얼리]_20090805_시계화보_06.jpg"],[265,"시계·주얼리","20090928_시계_화보_01.jpg","2009.09.28","[쥬얼리]_20090928_시계_화보_01.jpg"],[266,"시계·주얼리","20090928_시계_화보_02.jpg","2009.09.28","[쥬얼리]_20090928_시계_화보_02.jpg"],[267,"시계·주얼리","20090928_시계_화보_03.jpg","2009.09.28","[쥬얼리]_20090928_시계_화보_03.jpg"],[268,"시계·주얼리","20090928_시계_화보_04.jpg","2009.09.28","[쥬얼리]_20090928_시계_화보_04.jpg"],[269,"시계·주얼리","20090928_시계_화보_05.jpg","2009.09.28","[쥬얼리]_20090928_시계_화보_05.jpg"],[270,"시계·주얼리","20090928_시계_화보_06.jpg","2009.09.28","[쥬얼리]_20090928_시계_화보_06.jpg"],[271,"시계·주얼리","20091002_주얼리_01.jpg","2009.10.02","[쥬얼리]_20091002_주얼리_01.jpg"],[272,"시계·주얼리","20091002_주얼리_02.jpg","2009.10.02","[쥬얼리]_20091002_주얼리_02.jpg"],[273,"시계·주얼리","20091002_주얼리_03.jpg","2009.10.02","[쥬얼리]_20091002_주얼리_03.jpg"],[274,"시계·주얼리","20091002_주얼리_04.jpg","2009.10.02","[쥬얼리]_20091002_주얼리_04.jpg"],[275,"시계·주얼리","20091005_불가리_화보_01.jpg","2009.10.05","[쥬얼리]_20091005_불가리_화보_01.jpg"],[276,"시계·주얼리","20091005_불가리_화보_02.jpg","2009.10.05","[쥬얼리]_20091005_불가리_화보_02.jpg"],[277,"화장품","20051031_제목없음_01.jpg","2005.10.31","[코스메틱]_20051031_제목없음_01.jpg"],[278,"화장품","20051031_제목없음_02.jpg","2005.10.31","[코스메틱]_20051031_제목없음_02.jpg"],[279,"화장품","20051031_제목없음_03.jpg","2005.10.31","[코스메틱]_20051031_제목없음_03.jpg"],[280,"화장품","20051031_제목없음_04.jpg","2005.10.31","[코스메틱]_20051031_제목없음_04.jpg"],[281,"화장품","20051031_제목없음_05.jpg","2005.10.31","[코스메틱]_20051031_제목없음_05.jpg"],[282,"화장품","20051031_제목없음_06.jpg","2005.10.31","[코스메틱]_20051031_제목없음_06.jpg"],[283,"화장품","20051031_제목없음_07.jpg","2005.10.31","[코스메틱]_20051031_제목없음_07.jpg"],[284,"화장품","20051031_제목없음_08.jpg","2005.10.31","[코스메틱]_20051031_제목없음_08.jpg"],[285,"화장품","20051101_제목없음_01.jpg","2005.11.01","[코스메틱]_20051101_제목없음_01.jpg"],[286,"화장품","20051101_제목없음_02.jpg","2005.11.01","[코스메틱]_20051101_제목없음_02.jpg"],[287,"화장품","20051101_제목없음_03.jpg","2005.11.01","[코스메틱]_20051101_제목없음_03.jpg"],[288,"화장품","20051101_제목없음_04.jpg","2005.11.01","[코스메틱]_20051101_제목없음_04.jpg"],[289,"화장품","20051101_제목없음_05.jpg","2005.11.01","[코스메틱]_20051101_제목없음_05.jpg"],[290,"화장품","20051101_제목없음_06.jpg","2005.11.01","[코스메틱]_20051101_제목없음_06.jpg"],[291,"화장품","20051101_제목없음_07.jpg","2005.11.01","[코스메틱]_20051101_제목없음_07.jpg"],[292,"화장품","20060102_제목없음_40020784352_01.jpg","2006.01.02","[코스메틱]_20060102_제목없음_40020784352_01.jpg"],[293,"화장품","20060102_제목없음_40020784874_01.jpg","2006.01.02","[코스메틱]_20060102_제목없음_40020784874_01.jpg"],[294,"화장품","20060729_화장품_40026899674_01.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899674_01.jpg"],[295,"화장품","20060729_화장품_40026899674_02.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899674_02.jpg"],[296,"화장품","20060729_화장품_40026899674_03.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899674_03.jpg"],[297,"화장품","20060729_화장품_40026899760_01.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899760_01.jpg"],[298,"화장품","20060729_화장품_40026899760_02.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899760_02.jpg"],[299,"화장품","20060729_화장품_40026899760_03.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899760_03.jpg"],[300,"화장품","20060729_화장품_40026899760_04.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899760_04.jpg"],[301,"화장품","20060729_화장품_40026899760_05.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899760_05.jpg"],[302,"화장품","20060729_화장품_40026899760_06.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899760_06.jpg"],[303,"화장품","20060729_화장품_40026899760_07.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899760_07.jpg"],[304,"화장품","20060729_화장품_40026899838_01.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899838_01.jpg"],[305,"화장품","20060729_화장품_40026899838_02.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899838_02.jpg"],[306,"화장품","20060729_화장품_40026899838_03.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899838_03.jpg"],[307,"화장품","20060729_화장품_40026899838_04.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899838_04.jpg"],[308,"화장품","20060729_화장품_40026899838_05.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899838_05.jpg"],[309,"화장품","20060729_화장품_40026899838_06.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899838_06.jpg"],[310,"화장품","20060729_화장품_40026899935_01.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899935_01.jpg"],[311,"화장품","20060729_화장품_40026899935_02.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899935_02.jpg"],[312,"화장품","20060729_화장품_40026899935_03.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899935_03.jpg"],[313,"화장품","20060729_화장품_40026899935_04.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899935_04.jpg"],[314,"화장품","20060729_화장품_40026899935_05.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899935_05.jpg"],[315,"화장품","20060729_화장품_40026899935_06.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899935_06.jpg"],[316,"화장품","20060729_화장품_40026899935_07.jpg","2006.07.29","[코스메틱]_20060729_화장품_40026899935_07.jpg"],[317,"화장품","20060807_cellex-c_01.jpg","2006.08.07","[코스메틱]_20060807_cellex-c_01.jpg"],[318,"화장품","20060816_자인_01.jpg","2006.08.16","[코스메틱]_20060816_자인_01.jpg"],[319,"화장품","20060912_제니스웰_01.jpg","2006.09.12","[코스메틱]_20060912_제니스웰_01.jpg"],[320,"화장품","20061009_코리아나화장품_미용지컷_01.jpg","2006.10.09","[코스메틱]_20061009_코리아나화장품_미용지컷_01.jpg"],[321,"화장품","20061009_코리아나화장품_미용지컷_02.jpg","2006.10.09","[코스메틱]_20061009_코리아나화장품_미용지컷_02.jpg"],[322,"화장품","20061017_화장품_40029769236_01.jpg","2006.10.17","[코스메틱]_20061017_화장품_40029769236_01.jpg"],[323,"화장품","20061017_화장품_40029769236_02.jpg","2006.10.17","[코스메틱]_20061017_화장품_40029769236_02.jpg"],[324,"화장품","20061017_화장품_40029769236_03.jpg","2006.10.17","[코스메틱]_20061017_화장품_40029769236_03.jpg"],[325,"화장품","20061017_화장품_40029769236_04.jpg","2006.10.17","[코스메틱]_20061017_화장품_40029769236_04.jpg"],[326,"화장품","20061017_화장품_40029769248_01.jpg","2006.10.17","[코스메틱]_20061017_화장품_40029769248_01.jpg"],[327,"화장품","20061020_새로나온_한방미인_01.jpg","2006.10.20","[코스메틱]_20061020_새로나온_한방미인_01.jpg"],[328,"화장품","20061030_가네보_애드버토리얼_01.jpg","2006.10.30","[코스메틱]_20061030_가네보_애드버토리얼_01.jpg"],[329,"화장품","20061102_공유_코리아나_10월_달력배경_01.jpg","2006.11.02","[코스메틱]_20061102_공유_코리아나_10월_달력배경_01.jpg"],[330,"화장품","20061102_공유_코리아나_10월_달력배경_02.jpg","2006.11.02","[코스메틱]_20061102_공유_코리아나_10월_달력배경_02.jpg"],[331,"화장품","20061128_사임당화장품_01.jpg","2006.11.28","[코스메틱]_20061128_사임당화장품_01.jpg"],[332,"화장품","20070920_화장품_01.jpg","2007.09.20","[코스메틱]_20070920_화장품_01.jpg"],[333,"화장품","20070920_화장품_02.jpg","2007.09.20","[코스메틱]_20070920_화장품_02.jpg"],[334,"화장품","20071005_럭셔리크림_01.jpg","2007.10.05","[코스메틱]_20071005_럭셔리크림_01.jpg"],[335,"화장품","20071206_코리아나_01.jpg","2007.12.06","[코스메틱]_20071206_코리아나_01.jpg"],[336,"화장품","20071206_코리아나_02.jpg","2007.12.06","[코스메틱]_20071206_코리아나_02.jpg"],[337,"화장품","20071206_코리아나_03.jpg","2007.12.06","[코스메틱]_20071206_코리아나_03.jpg"],[338,"화장품","20080415_cellex-c_01.jpg","2008.04.15","[코스메틱]_20080415_cellex-c_01.jpg"],[339,"화장품","20080604_옛날옛적에_01.jpg","2008.06.04","[코스메틱]_20080604_옛날옛적에_01.jpg"],[340,"화장품","20080604_옛날옛적에_02.jpg","2008.06.04","[코스메틱]_20080604_옛날옛적에_02.jpg"],[341,"화장품","20080604_옛날옛적에_03.jpg","2008.06.04","[코스메틱]_20080604_옛날옛적에_03.jpg"],[342,"화장품","20080604_옛날옛적에_04.jpg","2008.06.04","[코스메틱]_20080604_옛날옛적에_04.jpg"],[343,"화장품","20080619_scinic_01.jpg","2008.06.19","[코스메틱]_20080619_scinic_01.jpg"],[344,"화장품","20080619_scinic_02.jpg","2008.06.19","[코스메틱]_20080619_scinic_02.jpg"],[345,"화장품","20130215_모나리자_01.jpg","2013.02.15","[코스메틱]_20130215_모나리자_01.jpg"],[346,"화장품","20130215_모나리자_02.jpg","2013.02.15","[코스메틱]_20130215_모나리자_02.jpg"],[347,"구두·가방","20060102_제목없음_01.jpg","2006.01.02","[bag and shoes]_20060102_제목없음_01.jpg"],[348,"인물","1997_01.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00001_.png"],[349,"인물","1997_02.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00002_.png"],[350,"인물","1997_03.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00003_.png"],[351,"인물","1997_04.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00004_.png"],[352,"인물","1997_05.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00005_.png"],[353,"인물","1997_06.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00006_.png"],[354,"인물","1997_07.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00007_.png"],[355,"인물","1997_08.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00008_.png"],[356,"인물","1997_09.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00009_.png"],[357,"인물","1997_10.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00010_.png"],[358,"인물","1997_11.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00011_.png"],[359,"인물","1997_12.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00012_.png"],[360,"인물","1997_13.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00013_.png"],[361,"인물","1997_14.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00014_.png"],[362,"인물","1997_15.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00015_.png"],[363,"인물","1997_16.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00017_.png"],[364,"인물","1997_17.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00018_.png"],[365,"인물","1997_18.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00019_.png"],[366,"인물","1997_19.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00020_.png"],[367,"인물","1997_20.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00021_.png"],[368,"인물","1997_21.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00022_.png"],[369,"인물","1997_22.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00023_.png"],[370,"인물","1997_23.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00025_.png"],[371,"인물","1997_24.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00026_.png"],[372,"인물","1997_25.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00027_.png"],[373,"인물","1997_26.jpg","1997","[인물사진 1997]_Kandinsky-ImageSR_00028_.png"],[374,"인물","1997_27.jpg","1997","[인물사진 1997]_img326.jpg"],[375,"구두·가방","leather-031.jpg","2005.12.05","[bag and shoes]_leather-031.jpg","meta"],[376,"구두·가방","leather-045.jpg","2005.12.05","[bag and shoes]_leather-045.jpg","meta"],[377,"구두·가방","leather-062.jpg","2005.12.05","[bag and shoes]_leather-062.jpg","meta"],[378,"구두·가방","leather-080.jpg","2005.12.05","[bag and shoes]_leather-080.jpg","meta"],[379,"구두·가방","ta-015.jpg","2006.05.14","[bag and shoes]_ta-015.jpg","meta"],[380,"화장품","3-1.jpg","2005.10.07","[코스메틱]_3-1.jpg","meta"],[381,"화장품","party-003.jpg","2004.10.11","[코스메틱]_party-003.jpg","meta"],[382,"가전제품","digital-040.jpg","2004.10.08","[가전]_digital-040.jpg","meta"],[383,"가전제품","digital-044.jpg","2004.10.08","[가전]_digital-044.jpg","meta"],[384,"가전제품","digital-054.jpg","2004.07.09","[가전]_digital-054.jpg","meta"],[385,"시계·주얼리","1-1.jpg","2005.10.07","[쥬얼리]_1-1.jpg","meta"],[386,"시계·주얼리","1-irimm.jpg","2013.03.28","[쥬얼리]_1-irimm.jpg","meta"],[387,"시계·주얼리","3.jpg","2008.05.26","[쥬얼리]_3.jpg","meta"],[388,"시계·주얼리","3-11.jpg","2006.02.10","[쥬얼리]_3-11.jpg","meta"],[389,"시계·주얼리","6.jpg","2008.05.26","[쥬얼리]_6.jpg","meta"],[390,"시계·주얼리","Untitled_Session00174.jpg","2017.08.26","[쥬얼리]_Untitled Session00174.jpg","meta"],[391,"시계·주얼리","foot_care-026.jpg","2004.05.05","[쥬얼리]_foot care-026.jpg","meta"],[392,"시계·주얼리","j1.jpg","2004.08.16","[쥬얼리]_j1.jpg","meta"],[393,"시계·주얼리","j4.jpg","2004.08.16","[쥬얼리]_j4.jpg","meta"],[394,"시계·주얼리","jewerly-017.jpg","2004.07.06","[쥬얼리]_jewerly-017.jpg","meta"],[395,"시계·주얼리","park-j-004.jpg","2004.05.05","[쥬얼리]_park-j-004.jpg","meta"],[396,"시계·주얼리","watch-1.jpg","2012.04.12","[쥬얼리]_watch-1.jpg","meta"],[397,"시계·주얼리","watch-2.jpg","2012.04.12","[쥬얼리]_watch-2.jpg","meta"],[398,"시계·주얼리","watch-3.jpg","2012.04.12","[쥬얼리]_watch-3.jpg","meta"],[399,"시계·주얼리","watch-4.jpg","2012.04.12","[쥬얼리]_watch-4.jpg","meta"],[400,"시계·주얼리","watch-5.jpg","2012.04.12","[쥬얼리]_watch-5.jpg","meta"],[401,"시계·주얼리","watch-6.jpg","2012.04.12","[쥬얼리]_watch-6.jpg","meta"]];
+var FINEART_CATEGORIES = [
+  {
+    "key": "the-stones",
+    "label": "Families",
+    "color": "#c9b28a",
+    "count": 27
+  },
+  {
+    "key": "animal-cards",
+    "label": "Animal Cards",
+    "color": "#a9c2a4",
+    "count": 66
+  },
+  {
+    "key": "amusement-park",
+    "label": "Forgotten Amusement Park",
+    "color": "#b6a9c7",
+    "count": 13
+  },
+  {
+    "key": "polaroid-notes",
+    "label": "Polaroid Notes",
+    "color": "#d3a8a0",
+    "count": 54
+  },
+  {
+    "key": "landscape",
+    "label": "Landscape",
+    "color": "#8fb0a9",
+    "count": 52
+  },
+  {
+    "key": "ink",
+    "label": "Ink",
+    "color": "#9aa3b5",
+    "count": 6
+  }
+];
+var FINEART_WORKS = [[1,"the-stones","02.jpg","2016.02.15","[Families] 02.jpg"],[2,"the-stones","03.jpg","2016.02.15","[Families] 03.jpg"],[3,"the-stones","05.jpg","2016.02.15","[Families] 05.jpg"],[4,"the-stones","07.jpg","2016.02.15","[Families] 07.jpg"],[5,"the-stones","08.jpg","2016.02.15","[Families] 08.jpg"],[6,"the-stones","09.jpg","2016.02.15","[Families] 09.jpg"],[7,"the-stones","10.jpg","2016.02.15","[Families] 10.jpg"],[8,"the-stones","11.jpg","2016.02.15","[Families] 11.jpg"],[9,"the-stones","12.jpg","2016.02.15","[Families] 12.jpg"],[10,"the-stones","13.jpg","2016.02.15","[Families] 13.jpg"],[11,"the-stones","14.jpg","2016.02.15","[Families] 14.jpg"],[12,"the-stones","15.jpg","2016.02.15","[Families] 15.jpg"],[13,"the-stones","16.jpg","2016.02.15","[Families] 16.jpg"],[14,"the-stones","17.jpg","2016.02.15","[Families] 17.jpg"],[15,"the-stones","18.jpg","2016.02.15","[Families] 18.jpg"],[16,"the-stones","19.jpg","2016.02.15","[Families] 19.jpg"],[17,"the-stones","20.jpg","2016.02.15","[Families] 20.jpg"],[18,"the-stones","21.jpg","2016.02.15","[Families] 21.jpg"],[19,"the-stones","22.jpg","2016.02.15","[Families] 22.jpg"],[20,"the-stones","23.jpg","2016.02.15","[Families] 23.jpg"],[21,"the-stones","24.jpg","2016.02.15","[Families] 24.jpg"],[22,"the-stones","25.jpg","2016.02.15","[Families] 25.jpg"],[23,"the-stones","26.jpg","2016.02.15","[Families] 26.jpg"],[24,"the-stones","27.jpg","2016.02.15","[Families] 27.jpg"],[25,"the-stones","28.jpg","2016.02.15","[Families] 28.jpg"],[26,"the-stones","29.jpg","2016.02.15","[Families] 29.jpg"],[27,"the-stones","30.jpg","2016.02.15","[Families] 30.jpg"],[28,"animal-cards","Kandinsky-ImageSR_00001_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00001_.png"],[29,"animal-cards","Kandinsky-ImageSR_00002_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00002_.png"],[30,"animal-cards","Kandinsky-ImageSR_00003_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00003_.png"],[31,"animal-cards","Kandinsky-ImageSR_00004_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00004_.png"],[32,"animal-cards","Kandinsky-ImageSR_00005_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00005_.png"],[33,"animal-cards","Kandinsky-ImageSR_00006_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00006_.png"],[34,"animal-cards","Kandinsky-ImageSR_00007_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00007_.png"],[35,"animal-cards","Kandinsky-ImageSR_00008_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00008_.png"],[36,"animal-cards","Kandinsky-ImageSR_00009_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00009_.png"],[37,"animal-cards","Kandinsky-ImageSR_00010_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00010_.png"],[38,"animal-cards","Kandinsky-ImageSR_00011_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00011_.png"],[39,"animal-cards","Kandinsky-ImageSR_00012_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00012_.png"],[40,"animal-cards","Kandinsky-ImageSR_00013_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00013_.png"],[41,"animal-cards","Kandinsky-ImageSR_00014_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00014_.png"],[42,"animal-cards","Kandinsky-ImageSR_00015_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00015_.png"],[43,"animal-cards","Kandinsky-ImageSR_00016_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00016_.png"],[44,"animal-cards","Kandinsky-ImageSR_00017_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00017_.png"],[45,"animal-cards","Kandinsky-ImageSR_00018_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00018_.png"],[46,"animal-cards","Kandinsky-ImageSR_00019_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00019_.png"],[47,"animal-cards","Kandinsky-ImageSR_00020_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00020_.png"],[48,"animal-cards","Kandinsky-ImageSR_00021_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00021_.png"],[49,"animal-cards","Kandinsky-ImageSR_00022_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00022_.png"],[50,"animal-cards","Kandinsky-ImageSR_00023_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00023_.png"],[51,"animal-cards","Kandinsky-ImageSR_00024_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00024_.png"],[52,"animal-cards","Kandinsky-ImageSR_00025_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00025_.png"],[53,"animal-cards","Kandinsky-ImageSR_00026_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00026_.png"],[54,"animal-cards","Kandinsky-ImageSR_00027_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00027_.png"],[55,"animal-cards","Kandinsky-ImageSR_00028_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00028_.png"],[56,"animal-cards","Kandinsky-ImageSR_00029_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00029_.png"],[57,"animal-cards","Kandinsky-ImageSR_00030_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00030_.png"],[58,"animal-cards","Kandinsky-ImageSR_00031_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00031_.png"],[59,"animal-cards","Kandinsky-ImageSR_00032_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00032_.png"],[60,"animal-cards","Kandinsky-ImageSR_00033_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00033_.png"],[61,"animal-cards","Kandinsky-ImageSR_00034_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00034_.png"],[62,"animal-cards","Kandinsky-ImageSR_00035_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00035_.png"],[63,"animal-cards","Kandinsky-ImageSR_00036_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00036_.png"],[64,"animal-cards","Kandinsky-ImageSR_00037_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00037_.png"],[65,"animal-cards","Kandinsky-ImageSR_00038_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00038_.png"],[66,"animal-cards","Kandinsky-ImageSR_00039_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00039_.png"],[67,"animal-cards","Kandinsky-ImageSR_00040_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00040_.png"],[68,"animal-cards","Kandinsky-ImageSR_00041_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00041_.png"],[69,"animal-cards","Kandinsky-ImageSR_00042_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00042_.png"],[70,"animal-cards","Kandinsky-ImageSR_00043_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00043_.png"],[71,"animal-cards","Kandinsky-ImageSR_00044_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00044_.png"],[72,"animal-cards","Kandinsky-ImageSR_00045_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00045_.png"],[73,"animal-cards","Kandinsky-ImageSR_00046_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00046_.png"],[74,"animal-cards","Kandinsky-ImageSR_00047_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00047_.png"],[75,"animal-cards","Kandinsky-ImageSR_00048_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00048_.png"],[76,"animal-cards","Kandinsky-ImageSR_00049_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00049_.png"],[77,"animal-cards","Kandinsky-ImageSR_00050_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00050_.png"],[78,"animal-cards","Kandinsky-ImageSR_00051_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00051_.png"],[79,"animal-cards","Kandinsky-ImageSR_00052_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00052_.png"],[80,"animal-cards","Kandinsky-ImageSR_00053_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00053_.png"],[81,"animal-cards","Kandinsky-ImageSR_00054_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00054_.png"],[82,"animal-cards","Kandinsky-ImageSR_00055_.jpg","—","[Animal Cards] Kandinsky-ImageSR_00055_.png"],[83,"amusement-park","20081226_시간_속의_유원지_01.jpg","2008.12.26","[Forgotten Amusement Park] 20081226_시간_속의_유원지_01.jpg"],[84,"amusement-park","20081226_시간_속의_유원지_02.jpg","2008.12.26","[Forgotten Amusement Park] 20081226_시간_속의_유원지_02.jpg"],[85,"amusement-park","20081226_시간_속의_유원지_03.jpg","2008.12.26","[Forgotten Amusement Park] 20081226_시간_속의_유원지_03.jpg"],[86,"amusement-park","20081226_시간_속의_유원지_04.jpg","2008.12.26","[Forgotten Amusement Park] 20081226_시간_속의_유원지_04.jpg"],[87,"amusement-park","20081226_시간_속의_유원지_05.jpg","2008.12.26","[Forgotten Amusement Park] 20081226_시간_속의_유원지_05.jpg"],[88,"amusement-park","20081226_시간_속의_유원지_06.jpg","2008.12.26","[Forgotten Amusement Park] 20081226_시간_속의_유원지_06.jpg"],[89,"amusement-park","20081226_시간_속의_유원지_07.jpg","2008.12.26","[Forgotten Amusement Park] 20081226_시간_속의_유원지_07.jpg"],[90,"amusement-park","20081226_시간_속의_유원지_08.jpg","2008.12.26","[Forgotten Amusement Park] 20081226_시간_속의_유원지_08.jpg"],[91,"amusement-park","20081226_시간_속의_유원지_09.jpg","2008.12.26","[Forgotten Amusement Park] 20081226_시간_속의_유원지_09.jpg"],[92,"amusement-park","20081226_시간_속의_유원지_10.jpg","2008.12.26","[Forgotten Amusement Park] 20081226_시간_속의_유원지_10.jpg"],[93,"amusement-park","20081226_시간_속의_유원지_11.jpg","2008.12.26","[Forgotten Amusement Park] 20081226_시간_속의_유원지_11.jpg"],[94,"amusement-park","20081226_시간_속의_유원지_12.jpg","2008.12.26","[Forgotten Amusement Park] 20081226_시간_속의_유원지_12.jpg"],[95,"amusement-park","20081226_시간_속의_유원지_13.jpg","2008.12.26","[Forgotten Amusement Park] 20081226_시간_속의_유원지_13.jpg"],[96,"polaroid-notes","Kandinsky-ImageSR_00001_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00001_.png"],[97,"polaroid-notes","Kandinsky-ImageSR_00002_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00002_.png"],[98,"polaroid-notes","Kandinsky-ImageSR_00003_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00003_.png"],[99,"polaroid-notes","Kandinsky-ImageSR_00004_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00004_.png"],[100,"polaroid-notes","Kandinsky-ImageSR_00005_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00005_.png"],[101,"polaroid-notes","Kandinsky-ImageSR_00006_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00006_.png"],[102,"polaroid-notes","Kandinsky-ImageSR_00007_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00007_.png"],[103,"polaroid-notes","Kandinsky-ImageSR_00008_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00008_.png"],[104,"polaroid-notes","Kandinsky-ImageSR_00009_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00009_.png"],[105,"polaroid-notes","Kandinsky-ImageSR_00010_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00010_.png"],[106,"polaroid-notes","Kandinsky-ImageSR_00011_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00011_.png"],[107,"polaroid-notes","Kandinsky-ImageSR_00012_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00012_.png"],[108,"polaroid-notes","Kandinsky-ImageSR_00017_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00017_.png"],[109,"polaroid-notes","Kandinsky-ImageSR_00018_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00018_.png"],[110,"polaroid-notes","Kandinsky-ImageSR_00019_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00019_.png"],[111,"polaroid-notes","Kandinsky-ImageSR_00020_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00020_.png"],[112,"polaroid-notes","Kandinsky-ImageSR_00021_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00021_.png"],[113,"polaroid-notes","Kandinsky-ImageSR_00022_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00022_.png"],[114,"polaroid-notes","Kandinsky-ImageSR_00023_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00023_.png"],[115,"polaroid-notes","Kandinsky-ImageSR_00024_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00024_.png"],[116,"polaroid-notes","Kandinsky-ImageSR_00025_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00025_.png"],[117,"polaroid-notes","Kandinsky-ImageSR_00026_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00026_.png"],[118,"polaroid-notes","Kandinsky-ImageSR_00027_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00027_.png"],[119,"polaroid-notes","Kandinsky-ImageSR_00028_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00028_.png"],[120,"polaroid-notes","Kandinsky-ImageSR_00029_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00029_.png"],[121,"polaroid-notes","Kandinsky-ImageSR_00030_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00030_.png"],[122,"polaroid-notes","Kandinsky-ImageSR_00031_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00031_.png"],[123,"polaroid-notes","Kandinsky-ImageSR_00032_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00032_.png"],[124,"polaroid-notes","Kandinsky-ImageSR_00033_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00033_.png"],[125,"polaroid-notes","Kandinsky-ImageSR_00034_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00034_.png"],[126,"polaroid-notes","Kandinsky-ImageSR_00035_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00035_.png"],[127,"polaroid-notes","Kandinsky-ImageSR_00036_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00036_.png"],[128,"polaroid-notes","Kandinsky-ImageSR_00037_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00037_.png"],[129,"polaroid-notes","Kandinsky-ImageSR_00038_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00038_.png"],[130,"polaroid-notes","Kandinsky-ImageSR_00039_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00039_.png"],[131,"polaroid-notes","Kandinsky-ImageSR_00040_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00040_.png"],[132,"polaroid-notes","Kandinsky-ImageSR_00041_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00041_.png"],[133,"polaroid-notes","Kandinsky-ImageSR_00042_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00042_.png"],[134,"polaroid-notes","Kandinsky-ImageSR_00043_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00043_.png"],[135,"polaroid-notes","Kandinsky-ImageSR_00044_.jpg","—","[Polaroid Notes] Kandinsky-ImageSR_00044_.png"],[136,"landscape","20240126_창문=액자_01.jpg","2024.01.26","[Landscape] 20240126_창문=액자_01.jpg"],[137,"landscape","20240127_또하나의_나_01.jpg","2024.01.27","[Landscape] 20240127_또하나의_나_01.jpg"],[138,"landscape","20240128_다리_01.jpg","2024.01.28","[Landscape] 20240128_다리_01.jpg"],[139,"landscape","20240410_고수꽃_01.jpg","2024.04.10","[Landscape] 20240410_고수꽃_01.jpg"],[140,"landscape","20240526_벽어연_01.jpg","2024.05.26","[Landscape] 20240526_벽어연_01.jpg"],[141,"landscape","20240726_Stilllife-Basil_01.jpg","2024.07.26","[Landscape] 20240726_Stilllife-Basil_01.jpg"],[142,"landscape","20241001_잠재력_01.jpg","2024.10.01","[Landscape] 20241001_잠재력_01.jpg"],[143,"landscape","20241108_모교의_모과_01.jpg","2024.11.08","[Landscape] 20241108_모교의_모과_01.jpg"],[144,"landscape","20241202_대봉시_01.jpg","2024.12.02","[Landscape] 20241202_대봉시_01.jpg"],[145,"landscape","20241228_꽃_01.jpg","2024.12.28","[Landscape] 20241228_꽃_01.jpg"],[146,"landscape","Kandinsky-ImageSR_00001_.jpg","—","[Landscape] Kandinsky-ImageSR_00001_.jpg"],[147,"landscape","Kandinsky-ImageSR_00002_.jpg","—","[Landscape] Kandinsky-ImageSR_00002_.jpg"],[148,"landscape","Kandinsky-ImageSR_00003_.jpg","—","[Landscape] Kandinsky-ImageSR_00003_.jpg"],[149,"landscape","Kandinsky-ImageSR_00004_.jpg","—","[Landscape] Kandinsky-ImageSR_00004_.jpg"],[150,"landscape","Kandinsky-ImageSR_00005_.jpg","—","[Landscape] Kandinsky-ImageSR_00005_.jpg"],[151,"landscape","Kandinsky-ImageSR_00006_ (2).jpg","—","[Landscape] Kandinsky-ImageSR_00006_ (2).jpg"],[152,"landscape","Kandinsky-ImageSR_00006_.jpg","—","[Landscape] Kandinsky-ImageSR_00006_.jpg"],[153,"landscape","Kandinsky-ImageSR_00007_ (2).jpg","—","[Landscape] Kandinsky-ImageSR_00007_ (2).jpg"],[154,"landscape","Kandinsky-ImageSR_00007_.jpg","—","[Landscape] Kandinsky-ImageSR_00007_.jpg"],[155,"landscape","Kandinsky-ImageSR_00008_ (2).jpg","—","[Landscape] Kandinsky-ImageSR_00008_ (2).jpg"],[156,"landscape","Kandinsky-ImageSR_00008_.jpg","—","[Landscape] Kandinsky-ImageSR_00008_.jpg"],[157,"landscape","Kandinsky-ImageSR_00009_.jpg","—","[Landscape] Kandinsky-ImageSR_00009_.jpg"],[158,"landscape","Kandinsky-ImageSR_00010_ (2).jpg","—","[Landscape] Kandinsky-ImageSR_00010_ (2).jpg"],[159,"landscape","Kandinsky-ImageSR_00010_.jpg","—","[Landscape] Kandinsky-ImageSR_00010_.jpg"],[160,"landscape","Kandinsky-ImageSR_00011_ (2).jpg","—","[Landscape] Kandinsky-ImageSR_00011_ (2).jpg"],[161,"landscape","Kandinsky-ImageSR_00011_.jpg","—","[Landscape] Kandinsky-ImageSR_00011_.jpg"],[162,"landscape","Kandinsky-ImageSR_00012_ (2).jpg","—","[Landscape] Kandinsky-ImageSR_00012_ (2).jpg"],[163,"landscape","Kandinsky-ImageSR_00012_.jpg","—","[Landscape] Kandinsky-ImageSR_00012_.jpg"],[164,"landscape","Kandinsky-ImageSR_00013_ (2).jpg","—","[Landscape] Kandinsky-ImageSR_00013_ (2).jpg"],[165,"landscape","Kandinsky-ImageSR_00013_.jpg","—","[Landscape] Kandinsky-ImageSR_00013_.jpg"],[166,"landscape","Kandinsky-ImageSR_00014_.jpg","—","[Landscape] Kandinsky-ImageSR_00014_.jpg"],[167,"landscape","Kandinsky-ImageSR_00015_ (2).jpg","—","[Landscape] Kandinsky-ImageSR_00015_ (2).jpg"],[168,"landscape","Kandinsky-ImageSR_00015_.jpg","—","[Landscape] Kandinsky-ImageSR_00015_.jpg"],[169,"landscape","Kandinsky-ImageSR_00016_ (2).jpg","—","[Landscape] Kandinsky-ImageSR_00016_ (2).jpg"],[170,"landscape","Kandinsky-ImageSR_00016_.jpg","—","[Landscape] Kandinsky-ImageSR_00016_.jpg"],[171,"landscape","Kandinsky-ImageSR_00017_.jpg","—","[Landscape] Kandinsky-ImageSR_00017_.jpg"],[172,"landscape","Kandinsky-ImageSR_00018_.jpg","—","[Landscape] Kandinsky-ImageSR_00018_.jpg"],[173,"landscape","Kandinsky-ImageSR_00019_.jpg","—","[Landscape] Kandinsky-ImageSR_00019_.jpg"],[174,"landscape","Kandinsky-ImageSR_00020_ (2).jpg","—","[Landscape] Kandinsky-ImageSR_00020_ (2).jpg"],[175,"landscape","Kandinsky-ImageSR_00020_.jpg","—","[Landscape] Kandinsky-ImageSR_00020_.jpg"],[176,"landscape","Kandinsky-ImageSR_00021_ (2).jpg","—","[Landscape] Kandinsky-ImageSR_00021_ (2).jpg"],[177,"landscape","Kandinsky-ImageSR_00021_.jpg","—","[Landscape] Kandinsky-ImageSR_00021_.jpg"],[178,"landscape","Kandinsky-ImageSR_00022_ (2).jpg","—","[Landscape] Kandinsky-ImageSR_00022_ (2).jpg"],[179,"landscape","Kandinsky-ImageSR_00022_.jpg","—","[Landscape] Kandinsky-ImageSR_00022_.jpg"],[180,"landscape","Kandinsky-ImageSR_00023_.jpg","—","[Landscape] Kandinsky-ImageSR_00023_.jpg"],[181,"landscape","Kandinsky-ImageSR_00024_.jpg","—","[Landscape] Kandinsky-ImageSR_00024_.jpg"],[182,"landscape","Kandinsky-ImageSR_00025_.jpg","—","[Landscape] Kandinsky-ImageSR_00025_.jpg"],[183,"landscape","Kandinsky-ImageSR_00026_.jpg","—","[Landscape] Kandinsky-ImageSR_00026_.jpg"],[184,"landscape","Kandinsky-ImageSR_00027_.jpg","—","[Landscape] Kandinsky-ImageSR_00027_.jpg"],[185,"landscape","Kandinsky-ImageSR_00028_.jpg","—","[Landscape] Kandinsky-ImageSR_00028_.jpg"],[186,"landscape","Kandinsky-ImageSR_00029_.jpg","—","[Landscape] Kandinsky-ImageSR_00029_.jpg"],[187,"landscape","Kandinsky-ImageSR_00030_.jpg","—","[Landscape] Kandinsky-ImageSR_00030_.jpg"],[188,"animal-cards","beaver.jpg","2008.02.16","[Animal Cards] beaver.jpg"],[189,"animal-cards","boa.jpg","2008.02.16","[Animal Cards] boa.jpg"],[190,"animal-cards","lowland-gorilla.jpg","2008.02.16","[Animal Cards] lowland gorilla .jpg"],[191,"animal-cards","zoo11.jpg","2008.09.05","[Animal Cards] zoo11.jpg"],[192,"animal-cards","tortoise.jpg","2008.02.16","[Animal Cards] 거북이.jpg"],[193,"animal-cards","macaque-2.jpg","2008.02.24","[Animal Cards] 검둥이원숭이2.jpg"],[194,"animal-cards","vulture.jpg","2008.02.24","[Animal Cards] 독수리.jpg"],[195,"animal-cards","lion-2.jpg","2008.03.09","[Animal Cards] 사자-2.jpg"],[196,"animal-cards","wolf.jpg","2009.06.29","[Animal Cards] (85 of 167).jpg","photo"],[197,"animal-cards","gorilla.jpg","2008.02.24","[Animal Cards] IMG_0602.JPG","photo"],[198,"animal-cards","orangutan-1.jpg","2008.02.16","[Animal Cards] orangutan-1.jpg","photo"],[199,"polaroid-notes","streetlamp.jpg","2015.09.19","[Polaroid Notes] Untitled-36.jpg"],[200,"polaroid-notes","snowy-alley.jpg","2015.09.19","[Polaroid Notes] Untitled-30.jpg"],[201,"polaroid-notes","road-sign.jpg","2015.09.19","[Polaroid Notes] Untitled-38.jpg"],[202,"polaroid-notes","wildflower.jpg","2008.02.04","[Polaroid Notes] Untitled-45.jpg"],[203,"polaroid-notes","fallen-leaves.jpg","2007.11.26","[Polaroid Notes] Untitled-49.jpg"],[204,"polaroid-notes","ginkgo-leaves.jpg","2007.11.26","[Polaroid Notes] Untitled-50.jpg"],[205,"polaroid-notes","rose.jpg","2007.11.22","[Polaroid Notes] Untitled-51.JPG"],[206,"polaroid-notes","carnation.jpg","2007.11.22","[Polaroid Notes] Untitled-53.jpg"],[207,"polaroid-notes","dried-flower.jpg","2015.09.19","[Polaroid Notes] Untitled-39.jpg"],[208,"polaroid-notes","beach-posts.jpg","2015.09.19","[Polaroid Notes] Untitled-13.jpg"],[209,"polaroid-notes","misty-island.jpg","2015.09.19","[Polaroid Notes] Untitled-20.jpg"],[210,"polaroid-notes","sea-beach.jpg","2015.09.19","[Polaroid Notes] Untitled-10.jpg"],[211,"polaroid-notes","meadow-rock.jpg","2015.09.19","[Polaroid Notes] Untitled-33.jpg"],[212,"polaroid-notes","beach-sunset.jpg","—","[Polaroid Notes] ba-2.tif"],[213,"ink","a-tree.jpg","2016.08.13","[Ink] A Tree.jpg"],[214,"ink","carp2.jpg","2016.06.19","[Ink] carp2.jpg"],[215,"ink","carp-30.jpg","2016.06.19","[Ink] Carp+30.jpg"],[216,"ink","img-0202.jpg","2010.02.26","[Ink] IMG_0202.jpg"],[217,"ink","mg-7009.jpg","2014.03.29","[Ink] _MG_7009.jpg"],[218,"ink","mountain.jpg","2017.01.29","[Ink] 산.jpg"]];
+
+(function () {
+  'use strict';
+
+  function makeDataset(name, base, cats, works) {
+    var byKey = {};
+    cats.forEach(function (c) { byKey[c.key] = c; });
+    var items = works.map(function (w) {
+      return { idx: w[0], cat: w[1], name: w[2], date: w[3], orig: w[4], year: w[3].slice(0, 4), flag: w[5] || '' };
+    });
+    return { name: name, base: base, cats: cats, catByName: byKey, items: items,
+             allTitle: name === 'fineart' ? 'Fine Art — All Works' : 'All Works' };
+  }
+
+  var DATASETS = {
+    commercial: makeDataset('commercial', '', CATEGORIES, WORKS),
+    fineart: makeDataset('fineart', 'fine-art', FINEART_CATEGORIES, FINEART_WORKS)
+  };
+
+  var ITEMS = DATASETS.commercial.items;
+
+  var SLIDESHOW_MS = 4200;
+
+  var state = {
+    ds: DATASETS.commercial,
+    filter: 'all',
+    urls: {},
+    view: ITEMS.slice(),
+    lb: -1,
+    playing: false,
+    raf: 0,
+    playStart: 0,
+    failed: 0,
+    bannerDismissed: false,
+    lastFocus: null
+  };
+
+  var $ = function (id) { return document.getElementById(id); };
+  var root = document.documentElement;
+  var grid = $('grid');
+  var filtersEl = $('filters');
+  var lightbox = $('lightbox');
+  var lbImg = $('lbImg');
+  var lbStage = $('lbStage');
+  var lbMissing = $('lbMissing');
+  var lbPlay = $('lbPlay');
+  var lbProgress = $('lbProgress');
+  var banner = $('banner');
+  var toastEl = $('toast');
+  var folderInput = $('folderInput');
+  var preloadNext = new Image();
+  var preloadPrev = new Image();
+  var toastTimer = 0;
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (m) {
+      return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[m];
+    });
+  }
+  function pad(n) { return String(n).padStart(3, '0'); }
+  function catInfo(key) {
+    return state.ds.catByName[key] || { key: key, label: key, color: '#d6b47c' };
+  }
+  function srcFor(item) {
+    var ukey = item.cat + '/' + item.name;
+    if (state.urls[ukey]) return state.urls[ukey];
+    var base = state.ds.base ? state.ds.base + '/' : '';
+    return './' + base + encodeURIComponent(item.cat) + '/' + encodeURIComponent(item.name);
+  }
+  /* List-view thumbnails: ./thumbs/<base>/<cat>/<name>.<ext> (520 px WebP/JPEG, built by
+     work/build_thumbs.py). The original full-resolution photo is only requested by the
+     lightbox (showAt -> lbImg.src) and its next/prev preload. When the user links a local
+     folder via the folder picker, state.urls holds those local blob URLs and is used as-is. */
+  function thumbFile(name) {
+    return String(name).replace(/\.(jpe?g|png|webp)$/i, '.' + THUMB_EXT);
+  }
+  function thumbSrcFor(item) {
+    var ukey = item.cat + '/' + item.name;
+    if (state.urls[ukey]) return state.urls[ukey];
+    var base = state.ds.base ? state.ds.base + '/' : '';
+    return './thumbs/' + base + encodeURIComponent(item.cat) + '/' + encodeURIComponent(thumbFile(item.name));
+  }
+  function dateText(it, full) {
+    if (state.ds.name === 'commercial') {
+      if (it.flag === 'meta') return full ? it.date : it.year;
+      if (it.date.length === 4) return it.date;
+      return 'Uploaded ' + (full ? it.date : it.year);
+    }
+    return full ? it.date : it.year;
+  }
+  function dateTitle(it) {
+    if (state.ds.name === 'commercial') {
+      if (it.flag === 'meta') return 'File metadata date — not necessarily when the photo was taken';
+      if (it.date.length === 4) return 'Year from the archive';
+      return 'Naver Blog upload year from the original filename — not necessarily the shoot year';
+    }
+    if (it.date === '—') return 'Date not recorded in the file metadata';
+    return 'File metadata date — not necessarily when the photo was taken';
+  }
+  function uploadNote(it) {
+    if (state.ds.name === 'commercial') {
+      if (it.flag === 'meta') return 'Date from the file metadata — not necessarily when the photo was taken.';
+      if (it.date.length === 4) return 'Year from the 1997 portrait archive — not necessarily when the photo was taken.';
+      return 'Upload dates come from the original Naver Blog filenames — not necessarily when the photo was taken.';
+    }
+    if (it.date === '—') return 'This image has no date recorded in its file metadata.';
+    return 'Date from the file metadata — not necessarily when the photo was taken.';
+  }
+
+  /* ---------------- Hero background photo ----------------
+     A faint jewelry photo behind the hero on the right. It lives at the
+     relative path ./시계·주얼리/20070305_시계_02.jpg; if the user links
+     photos through the folder picker, the matching blob URL replaces it.
+     A missing file simply leaves the hero background empty (no error UI). */
+  var THUMB_EXT = 'webp';  /* list-view thumbnail extension (work/build_thumbs.py) */
+  var HERO_PHOTO = { cat: '시계·주얼리', name: '20070305_시계_02.jpg' };
+  var HERO_PHOTO_SRC = './thumbs/' + encodeURIComponent(HERO_PHOTO.cat) + '/' + encodeURIComponent(thumbFile(HERO_PHOTO.name));
+  var heroBg = $('heroBg');
+  var heroPhoto = $('heroPhoto');
+
+  function setHeroPhoto(url) {
+    if (!heroPhoto) return;
+    if (heroBg) heroBg.classList.remove('loaded', 'off');
+    heroPhoto.src = url || HERO_PHOTO_SRC;
+    if (heroPhoto.complete && heroPhoto.naturalWidth > 0 && heroBg) heroBg.classList.add('loaded');
+  }
+  if (heroPhoto) {
+    heroPhoto.addEventListener('load', function () {
+      if (heroBg) heroBg.classList.add('loaded');
+    });
+    heroPhoto.addEventListener('error', function () {
+      if (!heroBg) return;
+      heroBg.classList.remove('loaded');
+      heroBg.classList.add('off');
+    });
+    if (heroBg && heroPhoto.complete && heroPhoto.naturalWidth > 0) heroBg.classList.add('loaded');
+  }
+
+  /* ---------------- Theme ---------------- */
+  function setTheme(theme) {
+    root.setAttribute('data-theme', theme);
+    var btn = $('themeBtn');
+    var next = theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
+    btn.setAttribute('aria-label', next);
+    btn.setAttribute('title', next);
+    $('themeLabel').textContent = theme === 'dark' ? 'Dark' : 'Light';
+    try { localStorage.setItem('portfolio:theme', theme); } catch (e) {}
+  }
+  $('themeBtn').addEventListener('click', function () {
+    setTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+  });
+
+  /* ---------------- Thumbnail size ---------------- */
+  function setSize(size) {
+    root.setAttribute('data-size', size);
+    var btns = document.querySelectorAll('.seg-btn');
+    for (var i = 0; i < btns.length; i++) {
+      var on = btns[i].getAttribute('data-size') === size;
+      btns[i].classList.toggle('active', on);
+      btns[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+    try { localStorage.setItem('portfolio:size', size); } catch (e) {}
+  }
+  var segBtns = document.querySelectorAll('.seg-btn');
+  for (var sb = 0; sb < segBtns.length; sb++) {
+    (function (btn) {
+      btn.addEventListener('click', function () { setSize(btn.getAttribute('data-size')); });
+    })(segBtns[sb]);
+  }
+
+  /* ---------------- Filters ---------------- */
+  function buildFilters() {
+    var ds = state.ds;
+    var html = '<button type="button" class="filter" data-cat="all" aria-pressed="false">' +
+      '<span class="f-label">All</span> <span class="f-count">(' + ds.items.length + ')</span></button>';
+    for (var i = 0; i < ds.cats.length; i++) {
+      var c = ds.cats[i];
+      html += '<button type="button" class="filter" data-cat="' + esc(c.key) + '" aria-pressed="false">' +
+        '<span class="f-dot" style="--cat:' + c.color + '"></span>' +
+        '<span class="f-label">' + esc(c.label) + '</span> <span class="f-count">(' + c.count + ')</span></button>';
+    }
+    filtersEl.innerHTML = html;
+  }
+  filtersEl.addEventListener('click', function (e) {
+    var btn = e.target.closest('.filter');
+    if (!btn) return;
+    applyFilter(btn.getAttribute('data-cat'));
+  });
+
+  function applyFilter(cat, keepScroll) {
+    if (state.playing) stopSlideshow();
+    if (cat !== 'all' && !state.ds.catByName[cat]) cat = 'all';
+    state.filter = cat;
+    state.view = cat === 'all' ? state.ds.items.slice() : state.ds.items.filter(function (it) { return it.cat === cat; });
+    state.failed = 0;
+    renderGrid();
+
+    var btns = filtersEl.querySelectorAll('.filter');
+    for (var i = 0; i < btns.length; i++) {
+      var on = btns[i].getAttribute('data-cat') === cat;
+      btns[i].classList.toggle('active', on);
+      btns[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+
+    var title = cat === 'all' ? state.ds.allTitle : catInfo(cat).label;
+    $('sectionTitle').textContent = title;
+    $('sectionCount').textContent = state.view.length + ' Works';
+    $('toolbarCount').innerHTML = '<b>' + state.view.length + '</b> Works';
+
+    if (!keepScroll) {
+      var anchor = $('controls').offsetTop;
+      if (window.scrollY > anchor) {
+        window.scrollTo({ top: anchor, behavior: 'smooth' });
+      }
+    }
+  }
+
+  /* ---------------- About & Contact modal ---------------- */
+  var aboutModal = $('aboutModal');
+  var aboutBtn = $('aboutBtn');
+  var aboutClose = $('aboutClose');
+  var aboutLastFocus = null;
+  function openAbout() {
+    if (!aboutModal.hidden) return;
+    aboutLastFocus = document.activeElement;
+    aboutModal.hidden = false;
+    document.body.classList.add('no-scroll');
+    aboutClose.focus({ preventScroll: true });
+  }
+  function closeAbout() {
+    if (aboutModal.hidden) return;
+    aboutModal.hidden = true;
+    if (lightbox.hidden) document.body.classList.remove('no-scroll');
+    if (aboutLastFocus && typeof aboutLastFocus.focus === 'function') {
+      aboutLastFocus.focus({ preventScroll: true });
+    }
+  }
+  aboutBtn.addEventListener('click', openAbout);
+  aboutClose.addEventListener('click', closeAbout);
+  aboutModal.addEventListener('click', function (e) {
+    if (e.target === aboutModal || e.target === aboutModal.querySelector('.about-backdrop')) closeAbout();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (!aboutModal.hidden && e.key === 'Escape') { e.preventDefault(); closeAbout(); }
+  });
+
+  /* ---------------- Grid ---------------- */
+  function renderGrid() {
+    var view = state.view;
+    var parts = [];
+    for (var i = 0; i < view.length; i++) {
+      var it = view[i];
+      var c = catInfo(it.cat);
+      parts.push(
+        '<article class="card' + (it.cat === '인물' ? ' card-portrait' : '') + '" data-index="' + i + '">' +
+          '<button type="button" class="card-btn" data-open="' + i + '" aria-label="' +
+            esc('View photo No. ' + pad(it.idx) + ' — ' + c.label + ', ' + dateText(it, false)) + '">' +
+            '<div class="thumb">' +
+              '<img src="' + thumbSrcFor(it) + '" alt="' + esc(c.label + ' — ' + it.orig) + '" loading="lazy" decoding="async" draggable="false">' +
+              '<span class="thumb-no">' + pad(it.idx) + '</span>' +
+              '<span class="thumb-cat"><i class="t-dot" style="background:' + c.color + '"></i>' + esc(c.label) + '</span>' +
+              '<span class="thumb-missing">' +
+                '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>' +
+                '<b>Image not found</b><small>' + esc(it.name) + '</small>' +
+              '</span>' +
+            '</div>' +
+          '</button>' +
+          '<div class="card-info">' +
+            '<div class="card-top">' +
+              '<span class="card-left"><span class="card-no">No. ' + pad(it.idx) + '</span><span class="card-cat">' + esc(c.label) + '</span></span>' +
+              '<span class="card-year" title="' + esc(dateTitle(it)) + '">' + esc(dateText(it, false)) + '</span>' +
+            '</div>' +
+            '<p class="card-orig" title="' + esc(it.orig + (state.ds.name === 'commercial' ? (it.flag === 'meta' ? ' — original file name' : ' — original Naver Blog filename (date prefix = upload date)') : ' — original file name')) + '">' + esc(it.orig) + '</p>' +
+          '</div>' +
+        '</article>'
+      );
+    }
+    grid.innerHTML = parts.join('');
+  }
+
+  grid.addEventListener('load', function (e) {
+    var t = e.target;
+    if (t && t.tagName === 'IMG') {
+      t.classList.add('loaded');
+      if (t.parentNode) t.parentNode.classList.add('loaded');
+    }
+  }, true);
+
+  grid.addEventListener('error', function (e) {
+    var t = e.target;
+    if (t && t.tagName === 'IMG') {
+      if (t.parentNode) t.parentNode.classList.add('missing');
+      state.failed++;
+      if (!state.bannerDismissed && state.failed >= 3) banner.hidden = false;
+    }
+  }, true);
+
+  grid.addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-open]');
+    if (!btn) return;
+    openLightbox(parseInt(btn.getAttribute('data-open'), 10));
+  });
+
+  $('bannerClose').addEventListener('click', function () {
+    state.bannerDismissed = true;
+    banner.hidden = true;
+  });
+
+  /* ---------------- Toast ---------------- */
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 4600);
+  }
+
+  /* ---------------- Lightbox ---------------- */
+  function openLightbox(i) {
+    state.lastFocus = document.activeElement;
+    lightbox.hidden = false;
+    document.body.classList.add('no-scroll');
+    showAt(i);
+    $('lbClose').focus({ preventScroll: true });
+  }
+
+  function closeLightbox() {
+    if (state.playing) stopSlideshow();
+    lightbox.hidden = true;
+    document.body.classList.remove('no-scroll');
+    if (state.lastFocus && typeof state.lastFocus.focus === 'function') {
+      state.lastFocus.focus({ preventScroll: true });
+    }
+  }
+
+  function showAt(i) {
+    var view = state.view;
+    if (!view.length) return;
+    var n = view.length;
+    state.lb = ((i % n) + n) % n;
+    var it = view[state.lb];
+    var c = catInfo(it.cat);
+
+    $('lbPos').textContent = state.lb + 1;
+    $('lbTotal').textContent = n;
+    $('lbCat').textContent = c.label;
+    $('lbDot').style.background = c.color;
+    $('lbNo').textContent = 'No. ' + pad(it.idx);
+    $('lbUploaded').textContent = dateText(it, true);
+    $('lbUploaded').title = dateTitle(it);
+    $('lbUploadNote').textContent = uploadNote(it);
+    $('lbOrig').textContent = it.orig;
+    $('lbMissingText').textContent = "Couldn't load " + it.name + ' from its folder.';
+
+    lbStage.classList.remove('loaded');
+    lbMissing.hidden = true;
+    lbImg.classList.remove('shown', 'fail');
+    lbImg.classList.toggle('lb-small-card', (it.cat === 'animal-cards' || it.cat === 'polaroid-notes') && it.flag !== 'photo');
+    lbImg.alt = c.label + ' — ' + it.orig;
+    lbImg.src = srcFor(it);
+
+    preloadNext.src = srcFor(view[(state.lb + 1) % n]);
+    preloadPrev.src = srcFor(view[(state.lb - 1 + n) % n]);
+
+    if (state.playing) resetSlideshowTimer();
+  }
+
+  lbImg.addEventListener('load', function () {
+    lbStage.classList.add('loaded');
+    lbMissing.hidden = true;
+    lbImg.classList.add('shown');
+  });
+  lbImg.addEventListener('error', function () {
+    lbStage.classList.add('loaded');
+    lbImg.classList.add('fail');
+    lbMissing.hidden = false;
+  });
+
+  /* ---------------- Slideshow ---------------- */
+  function setPlayUI(on) {
+    lightbox.classList.toggle('playing', on);
+    lbPlay.classList.toggle('active', on);
+    lbPlay.setAttribute('aria-pressed', on ? 'true' : 'false');
+    $('lbPlayLabel').textContent = on ? 'Pause' : 'Slideshow';
+    lbPlay.setAttribute('aria-label', on ? 'Pause slideshow (Space)' : 'Start slideshow (Space)');
+    var svg = lbPlay.querySelector('svg');
+    if (svg) {
+      svg.innerHTML = on
+        ? '<rect x="6.5" y="5" width="4" height="14" rx="1"/><rect x="13.5" y="5" width="4" height="14" rx="1"/>'
+        : '<path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l11-6.8a.8.8 0 0 0 0-1.4l-11-6.8A.8.8 0 0 0 8 5.2z"/>';
+    }
+  }
+  function startSlideshow() {
+    state.playing = true;
+    setPlayUI(true);
+    resetSlideshowTimer();
+  }
+  function stopSlideshow() {
+    state.playing = false;
+    cancelAnimationFrame(state.raf);
+    setPlayUI(false);
+    lbProgress.style.width = '0%';
+  }
+  function toggleSlideshow() {
+    if (state.playing) stopSlideshow(); else startSlideshow();
+  }
+  function resetSlideshowTimer() {
+    cancelAnimationFrame(state.raf);
+    state.playStart = performance.now();
+    lbProgress.style.width = '0%';
+    function tick(now) {
+      if (!state.playing) return;
+      var t = Math.min(1, (now - state.playStart) / SLIDESHOW_MS);
+      lbProgress.style.width = (t * 100).toFixed(1) + '%';
+      if (t >= 1) {
+        showAt(state.lb + 1);
+        return;
+      }
+      state.raf = requestAnimationFrame(tick);
+    }
+    state.raf = requestAnimationFrame(tick);
+  }
+
+  lbPlay.addEventListener('click', toggleSlideshow);
+  $('lbPrev').addEventListener('click', function () { showAt(state.lb - 1); });
+  $('lbNext').addEventListener('click', function () { showAt(state.lb + 1); });
+  $('lbClose').addEventListener('click', closeLightbox);
+
+  document.addEventListener('keydown', function (e) {
+    if (lightbox.hidden) return;
+    if (e.key === 'Escape') { e.preventDefault(); closeLightbox(); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); showAt(state.lb + 1); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); showAt(state.lb - 1); }
+    else if (e.key === ' ' || e.code === 'Space') { e.preventDefault(); toggleSlideshow(); }
+    else if (e.key === 'Home') { e.preventDefault(); showAt(0); }
+    else if (e.key === 'End') { e.preventDefault(); showAt(state.view.length - 1); }
+  });
+
+  var touchX = null, touchY = null;
+  lbStage.addEventListener('touchstart', function (e) {
+    if (e.touches.length === 1) { touchX = e.touches[0].clientX; touchY = e.touches[0].clientY; }
+  }, { passive: true });
+  lbStage.addEventListener('touchend', function (e) {
+    if (touchX === null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    var dy = e.changedTouches[0].clientY - touchY;
+    touchX = null; touchY = null;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+      showAt(state.lb + (dx < 0 ? 1 : -1));
+    }
+  }, { passive: true });
+
+  /* ---------------- Local folder loader (webkitdirectory) ----------------
+     Maps local files back to the works of the active section. Folder
+     segments are checked against both the Korean folder names on disk and
+     their English display labels, so choosing 업스케일_분류 (or any parent
+     folder that contains it) links every photo correctly. */
+  var CAT_ALIASES = {};
+  function rebuildAliases() {
+    CAT_ALIASES = {};
+    state.ds.cats.forEach(function (c) {
+      var k = String(c.key).toLowerCase();
+      var l = String(c.label).toLowerCase();
+      CAT_ALIASES[k] = c.key;                                 // folder name on disk
+      CAT_ALIASES[k.replace(/-/g, ' ')] = c.key;
+      CAT_ALIASES[l] = c.key;                                 // English display label
+      CAT_ALIASES[l.replace(/&/g, 'and')] = c.key;
+      CAT_ALIASES[l.replace(/\s+/g, '-')] = c.key;
+    });
+    if (state.ds.name === 'fineart') {
+      CAT_ALIASES['the stones - small size'] = 'the-stones';
+      CAT_ALIASES['the stones'] = 'the-stones';
+      CAT_ALIASES['시간속의 유원지'] = 'amusement-park';
+      CAT_ALIASES['시간 속의 유원지'] = 'amusement-park';
+      CAT_ALIASES['시간_속의_유원지'] = 'amusement-park';
+      CAT_ALIASES['일상'] = 'polaroid-notes';
+    }
+  }
+
+  function categoryFromPath(relPath) {
+    var segs = String(relPath || '').split('/');
+    for (var i = 0; i < segs.length - 1; i++) {
+      var s = segs[i].trim().toLowerCase();
+      if (CAT_ALIASES[s]) return CAT_ALIASES[s];
+    }
+    return null;
+  }
+
+  var pickers = document.querySelectorAll('[data-pick-folder]');
+  for (var p = 0; p < pickers.length; p++) {
+    pickers[p].addEventListener('click', function () { folderInput.click(); });
+  }
+
+  folderInput.addEventListener('change', function () {
+    var files = Array.prototype.slice.call(folderInput.files || []);
+    if (!files.length) return;
+
+    var byName = {};
+    for (var i = 0; i < files.length; i++) {
+      var f = files[i];
+      if (!/\.(png|jpe?g|webp|gif|bmp|avif)$/i.test(f.name)) continue;
+      var key = f.name.toLowerCase();
+      if (!byName[key]) byName[key] = [];
+      byName[key].push(f);
+    }
+
+    var ds = state.ds;
+    var newUrls = {};
+    var matched = 0;
+    for (var j = 0; j < ds.items.length; j++) {
+      var it = ds.items[j];
+      var cands = byName[it.name.toLowerCase()];
+      if (!cands || !cands.length) continue;
+      var chosen = null;
+      for (var k = 0; k < cands.length; k++) {
+        if (categoryFromPath(cands[k].webkitRelativePath || '') === it.cat) { chosen = cands[k]; break; }
+      }
+      if (!chosen) chosen = cands[0];
+      newUrls[it.cat + '/' + it.name] = URL.createObjectURL(chosen);
+      matched++;
+    }
+
+    Object.keys(state.urls).forEach(function (k) { URL.revokeObjectURL(state.urls[k]); });
+    state.urls = newUrls;
+    state.failed = 0;
+    if (heroPhoto && ds.name === 'commercial') setHeroPhoto(newUrls[HERO_PHOTO.cat + '/' + HERO_PHOTO.name]);
+    renderGrid();
+    if (!lightbox.hidden) showAt(state.lb);
+
+    if (matched === ds.items.length) {
+      state.bannerDismissed = true;
+      banner.hidden = true;
+      toast('All ' + matched + ' photos linked.');
+    } else if (matched > 0) {
+      toast(matched + ' of ' + ds.items.length + ' photos linked. Select the folder that contains all ' + ds.cats.length + ' category folders.');
+    } else {
+      toast('No matching photos found. Select the folder that contains all ' + ds.cats.length + ' category folders.');
+    }
+    try { folderInput.value = ''; } catch (e) {}
+  });
+
+  /* ---------------- Commercial Photography ↔ Fine Art ---------------- */
+  var heroKicker = $('heroKicker');
+  var heroScript = $('heroScript');
+  var heroSub = $('heroSub');
+  var heroStats = $('heroStats');
+  var brandSub = $('brandSub');
+  var footerTitle = $('footerTitle');
+  var footerNote = $('footerNote');
+  var FINEART_HERO_SRC = './thumbs/fine-art/the-stones/27.webp';  /* same photo as the-the-stones/27.jpg, thumbnail copy */
+  var DISC = {
+    commercial: {
+      kicker: 'Selected Works · Advertising Photography',
+      script: 'Commercial Photography',
+      sub: 'Advertising Photography Archive · Since 1997 · 399 Works',
+      brand: 'Commercial Photography',
+      title: 'Joo Jaehong · Commercial Photography — Advertising Photography Archive',
+      footer: 'Joo Jaehong · Commercial Photography',
+      note: 'Advertising Photography Archive · Since 1997 · 399 Works — Offline portfolio for classroom presentation. Click any photo to view it full screen. Use ← → to browse, Space for slideshow, Esc to close. Dates marked “Uploaded” come from the original Naver Blog filenames and are not necessarily when the photo was taken.'
+    },
+    fineart: {
+      kicker: 'Selected Works · Fine Art',
+      script: 'Fine Art',
+      sub: 'Fine Art Archive · Since 1989 · 6 Categories · 218 Works',
+      brand: 'Fine Art',
+      title: 'Joo Jaehong · Fine Art — Fine Art Archive',
+      footer: 'Joo Jaehong · Fine Art',
+      note: 'Fine Art Archive · Since 1989 · 6 Categories · 218 Works — Click any photo to view it full screen. Use ← → to browse, Space for slideshow, Esc to close.'
+    }
+  };
+
+  function renderStats(ds) {
+    var html = '<div class="stat"><span class="stat-num">' + ds.items.length + '</span><span class="stat-label">Works</span></div>';
+    html += '<div class="stat"><span class="stat-num">' + ds.cats.length + '</span><span class="stat-label">' + (ds.cats.length === 1 ? 'Category' : 'Categories') + '</span></div>';
+    html += '<div class="stat"><span class="stat-num">' + (ds.name === 'commercial' ? 'Since 1997' : 'Since 1989') + '</span><span class="stat-label">Years</span></div>';
+    heroStats.innerHTML = html;
+  }
+
+  function setDiscipline(name, keepPage) {
+    var ds = DATASETS[name] || DATASETS.commercial;
+    name = ds.name;
+    if (state.playing) stopSlideshow();
+    if (!lightbox.hidden) closeLightbox();
+    Object.keys(state.urls).forEach(function (k) { URL.revokeObjectURL(state.urls[k]); });
+    state.ds = ds;
+    state.urls = {};
+    state.failed = 0;
+    state.filter = 'all';
+    document.body.setAttribute('data-discipline', name);
+    var btns = document.querySelectorAll('.disc-btn');
+    for (var i = 0; i < btns.length; i++) {
+      var on = btns[i].getAttribute('data-disc') === name;
+      btns[i].classList.toggle('active', on);
+      btns[i].setAttribute('aria-selected', on ? 'true' : 'false');
+      btns[i].tabIndex = on ? 0 : -1;
+    }
+    var d = DISC[name];
+    heroKicker.textContent = d.kicker;
+    heroScript.textContent = d.script;
+    heroSub.textContent = d.sub;
+    brandSub.textContent = d.brand;
+    footerTitle.textContent = d.footer;
+    footerNote.textContent = d.note;
+    document.title = d.title;
+    if (heroPhoto) setHeroPhoto(name === 'fineart' ? FINEART_HERO_SRC : HERO_PHOTO_SRC);
+    renderStats(ds);
+    rebuildAliases();
+    buildFilters();
+    applyFilter('all', true);
+    var heroEl = $('heroSection');
+    var galEl = $('gallery');
+    if (heroEl) { heroEl.classList.remove('disc-fade'); void heroEl.offsetWidth; heroEl.classList.add('disc-fade'); }
+    if (galEl) { galEl.classList.remove('disc-fade'); void galEl.offsetWidth; galEl.classList.add('disc-fade'); }
+    try { localStorage.setItem('portfolio:discipline', name); } catch (e) {}
+    if (!keepPage) window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  var discBtns = document.querySelectorAll('.disc-btn');
+  for (var db = 0; db < discBtns.length; db++) {
+    (function (btn, idx) {
+      btn.addEventListener('click', function () { setDiscipline(btn.getAttribute('data-disc')); });
+      btn.addEventListener('keydown', function (e) {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        e.preventDefault();
+        var next = discBtns[(idx + (e.key === 'ArrowRight' ? 1 : discBtns.length - 1)) % discBtns.length];
+        next.focus();
+        setDiscipline(next.getAttribute('data-disc'));
+      });
+    })(discBtns[db], db);
+  }
+
+  /* ---------------- Init ---------------- */
+  function init() {
+    var theme = 'dark';
+    var size = 'medium';
+    var disc = 'commercial';
+    try {
+      var t = localStorage.getItem('portfolio:theme');
+      var s = localStorage.getItem('portfolio:size');
+      var dv = localStorage.getItem('portfolio:discipline');
+      if (t === 'light' || t === 'dark') theme = t;
+      if (s === 'large' || s === 'medium' || s === 'compact') size = s;
+      if (dv === 'fineart' || dv === 'commercial') disc = dv;
+      if (location.hash === '#fine-art' || location.hash === '#fineart') disc = 'fineart';
+      if (location.hash === '#commercial') disc = 'commercial';
+    } catch (e) {}
+    setTheme(theme);
+    setSize(size);
+    setDiscipline(disc, true);
+  }
+  init();
+})();
+</script>
+
+<script>
+/* ============ Footer visitor counter ============
+   Public counter via Abacus (abacus.jasoncameron.dev) — no cookies, no personal data sent.
+   First load in a browser tab session calls /hit (one count per session); later loads only /get.
+   If the API is slow, blocked, or returns something unexpected, the counter simply stays hidden
+   (or shows the value already known in this session) — never a broken layout or "undefined". */
+(function () {
+  var wrap = document.getElementById('footerVisitors');
+  var num = document.getElementById('footerVisitorCount');
+  if (!wrap || !num) return;
+
+  var API = 'https://abacus.jasoncameron.dev';
+  var COUNTER = '/fotojoo/portfolio-visitors';
+  var FLAG = 'fotojoo:visitor-counted';
+  var CACHE = 'fotojoo:visitor-count';
+  var counted = false;
+  var cached = null;
+  try {
+    counted = sessionStorage.getItem(FLAG) === '1';
+    cached = sessionStorage.getItem(CACHE);
+  } catch (e) {}
+
+  function formatNumber(n) {
+    return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  }
+
+  function render(value) {
+    var n = typeof value === 'number' ? value : parseInt(value, 10);
+    if (!isFinite(n) || n < 0) return false;
+    num.textContent = formatNumber(n);
+    wrap.hidden = false;
+    return true;
+  }
+
+  if (typeof fetch !== 'function') {
+    if (cached !== null) render(cached);
+    return;
+  }
+
+  var controller = typeof AbortController === 'function' ? new AbortController() : null;
+  var timer = controller ? setTimeout(function () { controller.abort(); }, 8000) : null;
+
+  fetch(API + (counted ? '/get' : '/hit') + COUNTER, {
+    method: 'GET',
+    cache: 'no-store',
+    signal: controller ? controller.signal : undefined
+  })
+    .then(function (res) {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.json();
+    })
+    .then(function (data) {
+      if (timer) clearTimeout(timer);
+      var value = data && data.value;
+      if (!render(value)) throw new Error('Unexpected response');
+      if (!counted) {
+        counted = true;
+        try { sessionStorage.setItem(FLAG, '1'); } catch (e) {}
+      }
+      try { sessionStorage.setItem(CACHE, String(value)); } catch (e) {}
+    })
+    .catch(function () {
+      if (timer) clearTimeout(timer);
+      if (cached !== null) render(cached);
+    });
+})();
+</script>
+</body>
+</html>
