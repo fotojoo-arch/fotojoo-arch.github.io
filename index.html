@@ -371,6 +371,8 @@
   .thumb img.loaded{ opacity:1; }
   /* Portrait category: tall cadre photos frame on the face (upper area) instead of the middle */
   .card-portrait .thumb img{ object-position:50% 18%; }
+  /* Watches & Jewelry model shots: frame on the faces (per-photo Y set by --face-y on .card-face) */
+  .card-face .thumb img{ object-position:50% var(--face-y, 50%); }
   .card-btn:hover .thumb img.loaded,
   .card-btn:focus-visible .thumb img.loaded{ transform:scale(1.06); }
   .thumb::after{
@@ -1164,14 +1166,26 @@ var FINEART_WORKS = [[1,"the-stones","02.jpg","2016.02.15","[Families] 02.jpg"],
   });
 
   /* ---------------- Grid ---------------- */
+  /* Watches & Jewelry 모델 컷 7장: 얼굴 중심 프레이밍 — 사진별 object-position Y% ("cat/name" 키) */
+  var FACE_POS = {
+    '시계·주얼리/20070305_불가리_01.jpg': 10,
+    '시계·주얼리/20090401_웨딩_01.jpg': 14,
+    '시계·주얼리/20090401_웨딩_02.jpg': 0,
+    '시계·주얼리/20090401_웨딩_03.jpg': 8,
+    '시계·주얼리/20090401_웨딩_04.jpg': 6,
+    '시계·주얼리/20090122_웨딩쥬얼리_01.jpg': 0,
+    '시계·주얼리/20090122_웨딩쥬얼리_03.jpg': 0
+  };
   function renderGrid() {
     var view = state.view;
     var parts = [];
     for (var i = 0; i < view.length; i++) {
       var it = view[i];
       var c = catInfo(it.cat);
+      var faceY = FACE_POS[it.cat + '/' + it.name];
+      var isFace = (typeof faceY === 'number');
       parts.push(
-        '<article class="card' + (it.cat === '인물' ? ' card-portrait' : '') + '" data-index="' + i + '">' +
+        '<article class="card' + (it.cat === '인물' ? ' card-portrait' : '') + (isFace ? ' card-face' : '') + '" data-index="' + i + '"' + (isFace ? ' style="--face-y:' + faceY + '%"' : '') + '>' +
           '<button type="button" class="card-btn" data-open="' + i + '" aria-label="' +
             esc('View photo No. ' + pad(it.idx) + ' — ' + c.label + ', ' + dateText(it, false)) + '">' +
             '<div class="thumb">' +
