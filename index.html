@@ -659,10 +659,6 @@
     <div class="topbar-tools">
       <span class="view-count" id="toolbarCount"><b>389</b> Works</span>
       <button type="button" class="topbar-about" id="aboutBtn" aria-haspopup="dialog" aria-controls="aboutModal">About &amp; Contact</button>
-      <button type="button" class="tool-btn" data-pick-folder title="Load photos from a folder on this computer">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/></svg>
-        <span class="btn-text">Select Folder</span>
-      </button>
       <button type="button" class="tool-btn" id="themeBtn" aria-label="Switch to dark mode" title="Switch to dark mode">
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.3M12 19.2v2.3M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.3M19.2 12h2.3M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 14.6A8.3 8.3 0 0 1 9.4 3.8a8.3 8.3 0 1 0 10.8 10.8z"/></svg>
@@ -708,9 +704,8 @@
 <div class="banner" id="banner" hidden>
   <div class="banner-inner">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 2.6 17.2A2 2 0 0 0 4.3 20h15.4a2 2 0 0 0 1.7-2.8L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>
-    <div class="banner-text"><b>Some photos could not be loaded.</b> Place <b>index.html</b> inside the <b>업스케일_분류</b> folder, right next to the 8 category folders — or select the folder manually.</div>
+    <div class="banner-text"><b>Some photos could not be loaded.</b> Check your connection and reload the page.</div>
     <div class="banner-actions">
-      <button type="button" class="tool-btn" data-pick-folder>Select Folder</button>
       <button type="button" class="tool-btn" id="bannerClose">Dismiss</button>
     </div>
   </div>
@@ -764,8 +759,7 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
       <strong>Image not found</strong>
       <span id="lbMissingText">Couldn't load this photo from its folder.</span>
-      <button type="button" class="lb-btn" data-pick-folder>Select Folder</button>
-      <small>Keep index.html inside the 업스케일_분류 folder next to the 8 category folders, or select the folder manually.</small>
+      <small>Check your connection and reload the page.</small>
     </div>
   </div>
   <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Next photo (Right arrow)" title="Next (→)">
@@ -819,7 +813,6 @@
     </div>
   </div>
 </div>
-<input type="file" id="folderInput" webkitdirectory multiple hidden>
 
 <script>
 /* ============================================================
@@ -972,7 +965,6 @@ var FINEART_WORKS = [[1,"the-stones","02.jpg","2016.02.15","[Families] 02.jpg"],
   var lbProgress = $('lbProgress');
   var banner = $('banner');
   var toastEl = $('toast');
-  var folderInput = $('folderInput');
   var preloadNext = new Image();
   var preloadPrev = new Image();
   var toastTimer = 0;
@@ -1405,95 +1397,6 @@ var FINEART_WORKS = [[1,"the-stones","02.jpg","2016.02.15","[Families] 02.jpg"],
     }
   }, { passive: true });
 
-  /* ---------------- Local folder loader (webkitdirectory) ----------------
-     Maps local files back to the works of the active section. Folder
-     segments are checked against both the Korean folder names on disk and
-     their English display labels, so choosing 업스케일_분류 (or any parent
-     folder that contains it) links every photo correctly. */
-  var CAT_ALIASES = {};
-  function rebuildAliases() {
-    CAT_ALIASES = {};
-    state.ds.cats.forEach(function (c) {
-      var k = String(c.key).toLowerCase();
-      var l = String(c.label).toLowerCase();
-      CAT_ALIASES[k] = c.key;                                 // folder name on disk
-      CAT_ALIASES[k.replace(/-/g, ' ')] = c.key;
-      CAT_ALIASES[l] = c.key;                                 // English display label
-      CAT_ALIASES[l.replace(/&/g, 'and')] = c.key;
-      CAT_ALIASES[l.replace(/\s+/g, '-')] = c.key;
-    });
-    if (state.ds.name === 'fineart') {
-      CAT_ALIASES['the stones - small size'] = 'the-stones';
-      CAT_ALIASES['the stones'] = 'the-stones';
-      CAT_ALIASES['시간속의 유원지'] = 'amusement-park';
-      CAT_ALIASES['시간 속의 유원지'] = 'amusement-park';
-      CAT_ALIASES['시간_속의_유원지'] = 'amusement-park';
-      CAT_ALIASES['일상'] = 'polaroid-notes';
-    }
-  }
-
-  function categoryFromPath(relPath) {
-    var segs = String(relPath || '').split('/');
-    for (var i = 0; i < segs.length - 1; i++) {
-      var s = segs[i].trim().toLowerCase();
-      if (CAT_ALIASES[s]) return CAT_ALIASES[s];
-    }
-    return null;
-  }
-
-  var pickers = document.querySelectorAll('[data-pick-folder]');
-  for (var p = 0; p < pickers.length; p++) {
-    pickers[p].addEventListener('click', function () { folderInput.click(); });
-  }
-
-  folderInput.addEventListener('change', function () {
-    var files = Array.prototype.slice.call(folderInput.files || []);
-    if (!files.length) return;
-
-    var byName = {};
-    for (var i = 0; i < files.length; i++) {
-      var f = files[i];
-      if (!/\.(png|jpe?g|webp|gif|bmp|avif)$/i.test(f.name)) continue;
-      var key = f.name.toLowerCase();
-      if (!byName[key]) byName[key] = [];
-      byName[key].push(f);
-    }
-
-    var ds = state.ds;
-    var newUrls = {};
-    var matched = 0;
-    for (var j = 0; j < ds.items.length; j++) {
-      var it = ds.items[j];
-      var cands = byName[it.name.toLowerCase()];
-      if (!cands || !cands.length) continue;
-      var chosen = null;
-      for (var k = 0; k < cands.length; k++) {
-        if (categoryFromPath(cands[k].webkitRelativePath || '') === it.cat) { chosen = cands[k]; break; }
-      }
-      if (!chosen) chosen = cands[0];
-      newUrls[it.cat + '/' + it.name] = URL.createObjectURL(chosen);
-      matched++;
-    }
-
-    Object.keys(state.urls).forEach(function (k) { URL.revokeObjectURL(state.urls[k]); });
-    state.urls = newUrls;
-    state.failed = 0;
-    if (heroPhoto && ds.name === 'commercial') setHeroPhoto(newUrls[HERO_PHOTO.cat + '/' + HERO_PHOTO.name]);
-    renderGrid();
-    if (!lightbox.hidden) showAt(state.lb);
-
-    if (matched === ds.items.length) {
-      state.bannerDismissed = true;
-      banner.hidden = true;
-      toast('All ' + matched + ' photos linked.');
-    } else if (matched > 0) {
-      toast(matched + ' of ' + ds.items.length + ' photos linked. Select the folder that contains all ' + ds.cats.length + ' category folders.');
-    } else {
-      toast('No matching photos found. Select the folder that contains all ' + ds.cats.length + ' category folders.');
-    }
-    try { folderInput.value = ''; } catch (e) {}
-  });
-
   /* ---------------- Commercial Photography ↔ Fine Art ---------------- */
   var heroKicker = $('heroKicker');
   var heroScript = $('heroScript');
@@ -1559,7 +1462,6 @@ var FINEART_WORKS = [[1,"the-stones","02.jpg","2016.02.15","[Families] 02.jpg"],
     document.title = d.title;
     if (heroPhoto) setHeroPhoto(name === 'fineart' ? FINEART_HERO_SRC : HERO_PHOTO_SRC);
     renderStats(ds);
-    rebuildAliases();
     buildFilters();
     applyFilter('all', true);
     var heroEl = $('heroSection');
